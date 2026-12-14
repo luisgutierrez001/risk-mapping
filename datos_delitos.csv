@@ -1,0 +1,697 @@
+hechos_delito,delito,categoria_delito,competencia,calidad_juridica,sexo,edad,fecha_completa,anio,mes,dia,hora,minuto,colonia_hecho,alcaldia_hecho,municipio_hecho
+2928,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,35,09/10/2019,2019,10,9,18,50,CENTRO,CUAUHTEMOC,CDMX
+8488,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,09/10/2019,2019,10,9,18,50,LAS PEÑAS,IZTAPALAPA,CDMX
+6793,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,11/03/2019,2019,3,11,16,18,INDEPENDENCIA,BENITO JUAREZ,CDMX
+5224,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,12/05/2019,2019,5,12,5,19,HIPÓDROMO,CUAUHTEMOC,CDMX
+7579,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,54,11/01/2019,2019,1,11,16,18,EJERCITO DE ORIENTE ZONA PEÑON,IZTAPALAPA,CDMX
+1971,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,08/02/2019,2019,2,8,19,6,POLANCO,MIGUEL HIDALGO,CDMX
+2675,feminicidio,homicidio doloso,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,18,10/10/2019,2019,10,10,17,18,BARRIO 18,XOCHIMILCO,CDMX
+889,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,06/07/2019,2019,7,6,0,55,SANTIAGO SUR,TLAHUAC,CDMX
+4043,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,48,13/06/2019,2019,6,13,14,25,LINDAVISTA,GUSTAVO A. MADERO,CDMX
+4401,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,53,07/12/2019,2019,12,7,16,58,PIEDAD NARVARTE,BENITO JUAREZ,CDMX
+5269,usurpación de identidad,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,33,11/09/2019,2019,9,11,16,18,NARCISO MENDOZA SUPER MANZANA 4 VILLA COAPA,TLALPAN,CDMX
+208,amenazas,delito de bajo impacto,FUERO COMUN,OFENDIDO Y DENUNCIANTE,Femenino,77,07/04/2019,2019,4,7,16,58,GUERRERO,CUAUHTEMOC,CDMX
+4965,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,50,11/03/2019,2019,3,11,16,18,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+4646,robo a transeunte de celular con violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,09/05/2019,2019,5,9,18,50,INDUSTRIAL VALLEJO,AZCAPOTZALCO,CDMX
+499,lesiones intencionales por arma de fuego,lesiones dolosas por disparo de arma de fuego,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,13/08/2019,2019,8,13,14,25,LA NOPALERA,TLALPAN,CDMX
+5672,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,OFENDIDO Y DENUNCIANTE,Femenino,77,05/09/2019,2019,9,5,13,44,SANTO TOMAS AJUSCO,TLALPAN,CDMX
+8147,robo a negocio con violencia,robo a negocio con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,21,06/02/2019,2019,2,6,12,52,ESTRELLA,GUSTAVO A. MADERO,CDMX
+10,robo a transeunte a bordo de taxi público y privado con violencia,robo a pasajero a bordo de taxi con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,07/11/2019,2019,11,7,16,58,EL SANTUARIO,IZTAPALAPA,CDMX
+3251,robo de vehiculo de servicio público con violencia,robo de vehículo con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,05/02/2019,2019,2,5,13,44,SAN JUAN ESTRELLA,IZTAPALAPA,CDMX
+8220,robo a pasajero a bordo de metro sin violencia,robo a pasajero a bordo del metro con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,52,11/02/2019,2019,2,11,16,18,GUADALUPE INSURGENTES,GUSTAVO A. MADERO,CDMX
+6237,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,70,10/03/2019,2019,3,10,17,18,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+112,robo a transeunte de celular con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,11/12/2019,2019,12,11,16,18,TABACALERA,CUAUHTEMOC,CDMX
+1274,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,10/11/2019,2019,11,10,17,18,SAN BERNABÉ OCOTEPEC,LA MAGDALENA CONTRERAS,CDMX
+408,robo de objetos,delito de bajo impacto,FUERO COMUN,OFENDIDO,Masculino,71,12/05/2019,2019,5,12,5,19,RESIDENCIAL VILLA COAPA SUPER MANZANA 4,TLALPAN,CDMX
+8464,robo a transeunte a bordo de taxi público y privado con violencia,robo a pasajero a bordo de taxi con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,34,06/09/2019,2019,9,6,0,55,LOMAS ALTAS,MIGUEL HIDALGO,CDMX
+5812,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,47,13/06/2019,2019,6,13,14,25,SANTA MARÍA NONOALCO,ALVARO OBREGON,CDMX
+2091,robo a negocio con violencia,robo a negocio con violencia,FUERO COMUN,CADAVER,Masculino,38,07/01/2019,2019,1,7,16,58,LA HABANA,TLAHUAC,CDMX
+5049,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,05/07/2019,2019,7,5,13,44,ROMA NORTE,CUAUHTEMOC,CDMX
+1512,robo a pasajero a bordo de pesero colectivo con violencia,robo a pasajero a bordo de microbus con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,10/03/2019,2019,3,10,17,18,SAN ANDRES TOMATLAN - ZONA URBANA,IZTAPALAPA,CDMX
+6721,robo a transeunte a bordo de taxi público y privado con violencia,robo a pasajero a bordo de taxi con violencia,FUERO COMUN,CADAVER,Masculino,38,09/03/2019,2019,3,9,18,50,POLANCO,MIGUEL HIDALGO,CDMX
+190,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,09/02/2019,2019,2,9,18,50,PROGRESISTA,IZTAPALAPA,CDMX
+5115,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,05/07/2019,2019,7,5,13,44,CERRO DE LA ESTRELLA,IZTAPALAPA,CDMX
+4151,robo a pasajero a bordo de metro con violencia,robo a pasajero a bordo del metro con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,09/03/2019,2019,3,9,18,50,MIRAVALLE,BENITO JUAREZ,CDMX
+5954,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,36,05/02/2019,2019,2,5,13,44,EL JAG?EY,AZCAPOTZALCO,CDMX
+2965,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,09/03/2019,2019,3,9,18,50,ESTRELLA,GUSTAVO A. MADERO,CDMX
+822,homicidio culposo por tránsito vehicular (colision),delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,16,11/01/2019,2019,1,11,16,18,LA PURÍSIMA TICOMÁN,GUSTAVO A. MADERO,CDMX
+4888,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,43,11/08/2019,2019,8,11,16,18,SAN ANGEL,ALVARO OBREGON,CDMX
+4617,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,26,06/12/2019,2019,12,6,12,52,POPOTLA,MIGUEL HIDALGO,CDMX
+613,tentativa de robo de vehiculo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,24,05/10/2019,2019,10,5,13,44,SAN ANGEL,ALVARO OBREGON,CDMX
+3905,robo a negocio con violencia,robo a negocio con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,42,13/01/2019,2019,1,13,14,25,LOMAS DE CHAPULTEPEC I SECCIÓN,MIGUEL HIDALGO,CDMX
+3676,acoso sexual,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,33,09/02/2019,2019,2,9,18,50,BOSQUE DE CHAPULTEPEC I SECCIÓN,MIGUEL HIDALGO,CDMX
+7883,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,09/07/2019,2019,7,9,18,50,TACUBA,MIGUEL HIDALGO,CDMX
+144,"allanamiento de morada, despacho, oficina o establecimiento mercantil",delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,04/05/2019,2019,5,4,17,9,CENTRO,CUAUHTEMOC,CDMX
+9727,robo a transeunte de celular sin violencia,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,11/07/2019,2019,7,11,16,18,CENTRO,CUAUHTEMOC,CDMX
+312,robo a transeunte de celular con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,12/10/2019,2019,10,12,5,19,PASEOS DE CHURUBUSCO,IZTAPALAPA,CDMX
+6180,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,11/08/2019,2019,8,11,16,18,CENTRO,CUAUHTEMOC,CDMX
+1757,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,10/02/2019,2019,2,10,17,18,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+3182,robo de alhajas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,70,11/06/2019,2019,6,11,16,18,LOMAS DE CHAPULTEPEC I SECCIÓN,MIGUEL HIDALGO,CDMX
+38,robo de objetos,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,05/10/2019,2019,10,5,13,44,PORTALES SUR,BENITO JUAREZ,CDMX
+6828,lesiones culposas,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,11/12/2019,2019,12,11,16,18,SANTA MARIA LA RIBERA,CUAUHTEMOC,CDMX
+5589,robo a pasajero / conductor de vehiculo con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,04/05/2019,2019,5,4,17,9,PUEBLO SANTA FE,ALVARO OBREGON,CDMX
+2627,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,43,05/06/2019,2019,6,5,13,44,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+5779,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,07/11/2019,2019,11,7,16,58,PERALVILLO,CUAUHTEMOC,CDMX
+5799,robo a pasajero / conductor de vehiculo con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,14/01/2019,2019,1,14,7,10,PRO-HOGAR,AZCAPOTZALCO,CDMX
+598,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,62,04/07/2019,2019,7,4,17,9,GUADALUPE INN,ALVARO OBREGON,CDMX
+2070,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,08/03/2019,2019,3,8,19,6,ESCANDÓN I SECCIÓN,MIGUEL HIDALGO,CDMX
+2707,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,13/11/2019,2019,11,13,14,25,CALTONGO,XOCHIMILCO,CDMX
+1155,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,78,07/10/2019,2019,10,7,16,58,NARVARTE,BENITO JUAREZ,CDMX
+538,la administracion de justicia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,47,08/01/2019,2019,1,8,19,6,SANTA MARTHA ACATITLA,IZTAPALAPA,CDMX
+4029,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,52,04/08/2019,2019,8,4,17,9,HUAYATLA,LA MAGDALENA CONTRERAS,CDMX
+4194,la administracion de justicia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,78,06/01/2019,2019,1,6,12,52,BOSQUE DE LAS LOMAS,MIGUEL HIDALGO,CDMX
+278,delitos ambientales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,0,13/09/2019,2019,9,13,14,25,INDEPENDENCIA,BENITO JUAREZ,CDMX
+3377,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,11/07/2019,2019,7,11,16,18,AGRÍCOLA PANTITLAN,IZTACALCO,CDMX
+6245,quebrantamiento de sellos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,07/04/2019,2019,4,7,16,58,ROMA NORTE,CUAUHTEMOC,CDMX
+3922,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,05/08/2019,2019,8,5,13,44,ROMA NORTE,CUAUHTEMOC,CDMX
+9457,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,06/05/2019,2019,5,6,12,52,LOMAS DE CHAPULTEPEC I SECCIÓN,MIGUEL HIDALGO,CDMX
+1321,robo a transeunte a bordo de taxi publico y privado sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,35,09/03/2019,2019,3,9,18,50,JUÁREZ,CUAUHTEMOC,CDMX
+6437,robo a transeunte en negocio con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,48,09/08/2019,2019,8,9,18,50,VIADUCTO PIEDAD,IZTACALCO,CDMX
+7467,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,28,08/06/2019,2019,6,8,19,6,DEL CARMEN,GUSTAVO A. MADERO,CDMX
+9343,robo a negocio con violencia,robo a negocio con violencia,FUERO COMUN,CADAVER,Masculino,38,07/10/2019,2019,10,7,16,58,BUENAVISTA,IZTAPALAPA,CDMX
+5630,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,07/03/2019,2019,3,7,16,58,LOMAS DE LA ESTANCIA,IZTAPALAPA,CDMX
+7833,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,08/11/2019,2019,11,8,19,6,LAS CRUCES,LA MAGDALENA CONTRERAS,CDMX
+17,despojo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,68,08/05/2019,2019,5,8,19,6,ÁLAMOS,BENITO JUAREZ,CDMX
+5142,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,41,09/06/2019,2019,6,9,18,50,MERCED GÓMEZ,ALVARO OBREGON,CDMX
+7324,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,66,10/06/2019,2019,6,10,17,18,ÁLAMOS,BENITO JUAREZ,CDMX
+5838,robo a transeunte de celular con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,53,07/06/2019,2019,6,7,16,58,SAN JUAN DE ARAGÓN IV SECCIÓN,GUSTAVO A. MADERO,CDMX
+3616,lesiones culposas por caida,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,42,10/03/2019,2019,3,10,17,18,CENTRO,CUAUHTEMOC,CDMX
+4837,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,35,08/05/2019,2019,5,8,19,6,SAN MIGUEL XICALCO,TLALPAN,CDMX
+2732,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,41,07/06/2019,2019,6,7,16,58,EL RETOÑO,IZTAPALAPA,CDMX
+2624,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,25,10/03/2019,2019,3,10,17,18,LOMAS DE SOTELO I,MIGUEL HIDALGO,CDMX
+2620,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,36,13/03/2019,2019,3,13,14,25,HACIENDAS DE COYOACÁN,COYOACAN,CDMX
+5055,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,33,11/07/2019,2019,7,11,16,18,PEDREGAL DE CARRASCO,COYOACAN,CDMX
+4787,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,09/02/2019,2019,2,9,18,50,EJERCITO DE ORIENTE 2,IZTAPALAPA,CDMX
+9825,robo a pasajero a bordo de pesero colectivo con violencia,robo a pasajero a bordo de microbus con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,12/12/2019,2019,12,12,5,19,MARTÍN CARRERA,GUSTAVO A. MADERO,CDMX
+1050,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,21,10/01/2019,2019,1,10,17,18,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+6472,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA,Masculino,18,06/06/2019,2019,6,6,12,52,CONSTITUCIÓN DE LA REPÚBLICA,GUSTAVO A. MADERO,CDMX
+5976,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,07/07/2019,2019,7,7,16,58,CUAUHTÉMOC,CUAUHTEMOC,CDMX
+539,robo a negocio y vehiculo con violencia,robo a negocio con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,67,08/11/2019,2019,11,8,19,6,SAN PEDRO MÁRTIR,TLALPAN,CDMX
+8296,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,35,07/10/2019,2019,10,7,16,58,25 DE JULIO,GUSTAVO A. MADERO,CDMX
+161,robo a transeunte conductor de taxi publico y privado con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,04/04/2019,2019,4,4,17,9,EJERCITO DE AGUA PRIETA,IZTAPALAPA,CDMX
+2097,robo a transeunte a bordo de taxi público y privado con violencia,robo a pasajero a bordo de taxi con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,43,07/08/2019,2019,8,7,16,58,JUÁREZ,CUAUHTEMOC,CDMX
+7461,lesiones culposas por transito vehicular,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,05/09/2019,2019,9,5,13,44,CUAJIMALPA,CUAJIMALPA DE MORELOS,CDMX
+5459,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,05/02/2019,2019,2,5,13,44,20 DE NOVIEMBRE,VENUSTIANO CARRANZA,CDMX
+2570,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,52,08/11/2019,2019,11,8,19,6,POTRERILLO,LA MAGDALENA CONTRERAS,CDMX
+6425,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,09/09/2019,2019,9,9,18,50,PASTEROS,AZCAPOTZALCO,CDMX
+6137,robo a repartidor con violencia,robo a repartidor con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,07/12/2019,2019,12,7,16,58,GOLONDRINAS,ALVARO OBREGON,CDMX
+4669,robo a pasajero a bordo de metro sin violencia,robo a pasajero a bordo del metro con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,26,07/12/2019,2019,12,7,10,45,ROMA NORTE,CUAUHTEMOC,CDMX
+2332,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,51,10/11/2019,2019,11,10,17,18,INDUSTRIAL PUERTO AÉREO,VENUSTIANO CARRANZA,CDMX
+2769,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,57,09/02/2019,2019,2,9,18,50,DOCTORES,CUAUHTEMOC,CDMX
+6345,robo a transeunte de celular con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,10/04/2019,2019,4,10,17,18,LOMAS DE BECERRA,ALVARO OBREGON,CDMX
+8604,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,08/04/2019,2019,4,8,19,6,XOCHIPILLI,XOCHIMILCO,CDMX
+5428,delitos ambientales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,11/05/2019,2019,5,11,16,18,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+2700,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,27,10/11/2019,2019,11,10,17,18,CENTRO,CUAUHTEMOC,CDMX
+5783,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,LESIONADO,Masculino,49,13/08/2019,2019,8,13,14,25,PORTALES SUR,BENITO JUAREZ,CDMX
+2085,robo a negocio sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,13/01/2019,2019,1,13,14,25,NARVARTE,BENITO JUAREZ,CDMX
+4550,robo a negocio con violencia,robo a negocio con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,11/03/2019,2019,3,11,16,18,LOS REYES,TLAHUAC,CDMX
+8120,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,13/11/2019,2019,11,13,14,25,PENSIL NORTE,MIGUEL HIDALGO,CDMX
+7829,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,09/04/2019,2019,4,9,18,50,TACUBA,MIGUEL HIDALGO,CDMX
+7632,robo a pasajero a bordo de pesero colectivo con violencia,robo a pasajero a bordo de microbus con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,11/08/2019,2019,8,11,16,18,POSTAL,BENITO JUAREZ,CDMX
+6548,robo a pasajero / conductor de vehiculo con violencia,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,65,06/05/2019,2019,5,6,12,52,SANTA MARTHA ACATITLA,IZTAPALAPA,CDMX
+6687,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,24,06/10/2019,2019,10,6,0,55,JUSTO SIERRA,IZTAPALAPA,CDMX
+836,robo de placa de automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,41,11/04/2019,2019,4,11,16,18,EMILIO PORTES GIL,TLALPAN,CDMX
+4315,amenazas,delito de bajo impacto,FUERO COMUN,OFENDIDO,Masculino,71,07/09/2019,2019,9,7,10,45,PEÑÓN DE LOS BAÑOS,VENUSTIANO CARRANZA,CDMX
+4468,robo a transeunte de celular con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,07/02/2019,2019,2,7,16,58,AMPLIACIÓN GABRIEL RAMOS MILLÁN,IZTACALCO,CDMX
+204,daño en propiedad ajena intencional a casa habitacion,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,50,13/11/2019,2019,11,13,14,25,SAN JUAN DE ARAGÓN III SECCIÓN,GUSTAVO A. MADERO,CDMX
+3503,homicidio culposo por tránsito vehicular (colision),delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,05/09/2019,2019,9,5,13,44,LOS ALPES,ALVARO OBREGON,CDMX
+3001,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,04/03/2020,2020,3,4,14,22,SAN FRANCISCO TETECALA,AZCAPOTZALCO,CDMX
+7529,homicidio por arma de fuego,homicidio doloso,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,02/12/2020,2020,12,2,18,14,LEYES DE REFORMA 3A SECCIÓN,IZTAPALAPA,CDMX
+8259,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,05/07/2020,2020,7,5,12,19,CENTRO,CUAUHTEMOC,CDMX
+8053,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,05/06/2020,2020,6,5,12,19,SAN JUAN TEPEPAN,XOCHIMILCO,CDMX
+3647,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,VICTIMA,Masculino,18,05/04/2020,2020,4,5,12,19,TABACALERA,CUAUHTEMOC,CDMX
+4472,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,03/10/2020,2020,10,3,17,18,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+7258,robo de vehiculo de servicio particular con violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,46,04/12/2020,2020,12,4,14,22,SAN JERÓNIMO LÍDICE,LA MAGDALENA CONTRERAS,CDMX
+5413,falsedad ante autoridades,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,05/05/2020,2020,5,5,12,19,DOCTORES,CUAUHTEMOC,CDMX
+6438,robo a pasajero / conductor de vehiculo con violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,35,03/04/2020,2020,4,3,17,18,BUENAVISTA,CUAUHTEMOC,CDMX
+1398,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,45,03/11/2020,2020,11,3,17,18,NONOALCO TLATELOLCO,CUAUHTEMOC,CDMX
+2845,usurpación de identidad,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,04/12/2020,2020,12,4,14,22,PROGRESO,ALVARO OBREGON,CDMX
+1854,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,02/03/2020,2020,3,2,18,14,TEPALCATES,IZTAPALAPA,CDMX
+6558,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/01/2020,2020,1,4,14,22,GUERRERO,CUAUHTEMOC,CDMX
+8184,robo a oficina pública con violencia,robo a negocio con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,05/01/2020,2020,1,5,12,19,SAN FELIPE DE JESÚS,GUSTAVO A. MADERO,CDMX
+7630,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,03/05/2020,2020,5,3,17,18,DESARROLLO URBANO QUETZALCOATL,IZTAPALAPA,CDMX
+4145,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,03/08/2020,2020,8,3,17,18,SAN PEDRO DE LOS PINOS,ALVARO OBREGON,CDMX
+5456,lesiones intencionales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,03/09/2020,2020,9,3,17,18,SAN DIEGO CHURUBUSCO,COYOACAN,CDMX
+7187,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,62,03/07/2020,2020,7,3,17,18,OBRERA,CUAUHTEMOC,CDMX
+9864,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,55,01/12/2020,2020,12,1,5,12,MORELOS,CUAUHTEMOC,CDMX
+6785,robo de motocicleta con violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,05/04/2020,2020,4,5,12,19,LA CONCHITA,TLAHUAC,CDMX
+9780,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/03/2020,2020,3,2,18,14,ZEDEC SANTA FE,ALVARO OBREGON,CDMX
+4041,robo a pasajero a bordo de pesero colectivo con violencia,robo a pasajero a bordo de microbus con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,03/01/2020,2020,1,3,17,18,CHINAMPAC DE JUÁREZ,IZTAPALAPA,CDMX
+1327,robo a negocio sin violencia por farderos (tiendas de conveniencia),delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,27,03/04/2020,2020,4,3,17,18,2A AMPLIACIÓN PRESIDENTES,ALVARO OBREGON,CDMX
+951,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,LESIONADO,Masculino,23,04/03/2020,2020,3,4,14,22,ANGEL ZIMBRON,AZCAPOTZALCO,CDMX
+2545,robo de vehiculo de pedales,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,25,03/10/2020,2020,10,3,17,18,AREA FEDERAL PARQUE ECOLOGICO EL SALADO,IZTAPALAPA,CDMX
+5617,robo a casa habitacion con violencia,robo a casa habitación con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,46,06/05/2020,2020,5,6,10,45,EJERCITO DE ORIENTE ZONA PEÑON,IZTAPALAPA,CDMX
+1997,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,05/05/2020,2020,5,5,12,19,ÁLAMOS,BENITO JUAREZ,CDMX
+8398,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,66,01/03/2020,2020,3,1,5,12,JARDÍN BALBUENA,VENUSTIANO CARRANZA,CDMX
+1285,robo de animales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,01/07/2020,2020,7,1,5,12,SAN NICOLÁS TOTOLAPAN,LA MAGDALENA CONTRERAS,CDMX
+7261,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,01/12/2020,2020,12,1,5,12,LOMAS DE CHAPULTEPEC I SECCIÓN,MIGUEL HIDALGO,CDMX
+4435,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/07/2020,2020,7,4,14,22,SAN BARTOLO ATEPEHUACAN,GUSTAVO A. MADERO,CDMX
+3969,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/05/2020,2020,5,4,14,22,MIGUEL HIDALGO,TLAHUAC,CDMX
+6448,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,86,01/08/2020,2020,8,1,5,12,VALLE GÓMEZ,CUAUHTEMOC,CDMX
+56,daño en propiedad ajena intencional a casa habitacion,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,48,02/08/2020,2020,8,2,18,14,SAN LUCAS XOCHIMANCA,XOCHIMILCO,CDMX
+7695,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/03/2020,2020,3,2,18,14,ZACAHUITZCO,BENITO JUAREZ,CDMX
+761,robo a pasajero a bordo de metrobus sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,03/02/2020,2020,2,3,17,18,GUERRERO,CUAUHTEMOC,CDMX
+405,robo de vehiculo de servicio particular con violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,03/02/2020,2020,2,3,17,18,VALLE GÓMEZ,VENUSTIANO CARRANZA,CDMX
+8710,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,46,02/02/2020,2020,2,2,18,14,REFORMA POLÍTICA,IZTAPALAPA,CDMX
+59,robo de documentos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,59,03/03/2020,2020,3,3,17,18,CUAJIMALPA,CUAJIMALPA DE MORELOS,CDMX
+3974,daño en propiedad ajena intencional a casa habitacion,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,53,06/10/2020,2020,10,6,10,45,SAN NICOLÁS TETELCO,TLAHUAC,CDMX
+5700,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,25,01/08/2020,2020,8,1,5,12,SANTIAGO TULYEHUALCO - PUEBLO,XOCHIMILCO,CDMX
+4300,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,03/11/2020,2020,11,3,17,18,TLALPAN CENTRO II,TLALPAN,CDMX
+1141,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,01/05/2020,2020,5,1,5,12,MAZA,CUAUHTEMOC,CDMX
+9017,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,59,02/06/2020,2020,6,2,18,14,SALVADOR DÍAZ MIRÓN,GUSTAVO A. MADERO,CDMX
+9897,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,44,05/01/2020,2020,1,5,12,19,CENTRAL DE ABASTO,IZTAPALAPA,CDMX
+592,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,27,01/12/2020,2020,12,1,5,12,AMPLIACIÓN DANIEL GARZA,MIGUEL HIDALGO,CDMX
+9674,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/09/2020,2020,9,4,14,22,CENTRO,CUAUHTEMOC,CDMX
+2718,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,23,01/10/2020,2020,10,1,5,12,JUÁREZ,CUAUHTEMOC,CDMX
+2269,negacion del servicio publico,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,50,02/01/2020,2020,1,2,18,14,AMPLIACIÓN DANIEL GARZA,MIGUEL HIDALGO,CDMX
+6876,abuso de confianza,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,01/11/2020,2020,11,1,5,12,JARDINES DE LA PALMA,CUAJIMALPA DE MORELOS,CDMX
+6574,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,46,05/06/2020,2020,6,5,12,19,SANTIAGO TEPALCATLALPAN,XOCHIMILCO,CDMX
+3438,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,03/04/2020,2020,4,3,17,18,CENTRO,CUAUHTEMOC,CDMX
+6778,robo de vehiculo de servicio particular con violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,26,04/06/2020,2020,6,4,14,22,SAN ANDRÉS TOTOLTEPEC,TLALPAN,CDMX
+6847,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,04/07/2020,2020,7,4,14,22,BARRIO LA CONCEPCIÓN,COYOACAN,CDMX
+2805,robo de vehiculo de pedales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,05/11/2020,2020,11,5,12,19,ROMA NORTE,CUAUHTEMOC,CDMX
+327,robo a transeunte saliendo del banco con violencia,robo a cuentahabiente saliendo del cajero con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,02/12/2020,2020,12,2,18,14,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+9801,robo a negocio con violencia,robo a negocio con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,50,03/10/2020,2020,10,3,17,18,CUAUHTÉMOC,LA MAGDALENA CONTRERAS,CDMX
+5289,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/03/2020,2020,3,2,18,14,LOMAS DE SAN LORENZO,IZTAPALAPA,CDMX
+6969,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,02/05/2020,2020,5,2,18,14,POPOTLA,MIGUEL HIDALGO,CDMX
+9718,ddh relacionadas,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,21,01/03/2020,2020,3,1,5,12,SANTA ROSA,GUSTAVO A. MADERO,CDMX
+3544,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,44,03/11/2020,2020,11,3,17,18,SAN PEDRO ZACATENCO,GUSTAVO A. MADERO,CDMX
+7453,usurpación de identidad,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,28,04/10/2020,2020,10,4,14,22,AMPLIACIÓN PROGRESO NACIONAL,GUSTAVO A. MADERO,CDMX
+2114,robo de vehiculo de servicio particular con violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,01/02/2020,2020,2,1,5,12,SALVADOR DÍAZ MIRÓN,GUSTAVO A. MADERO,CDMX
+5143,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,52,04/02/2020,2020,2,4,14,22,PUEBLA,VENUSTIANO CARRANZA,CDMX
+6075,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/05/2020,2020,5,4,14,22,EMILIO PORTES GIL,TLALPAN,CDMX
+244,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,03/01/2020,2020,1,3,17,18,LEYES DE REFORMA 3A SECCIÓN,IZTAPALAPA,CDMX
+9986,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,29,01/04/2020,2020,4,1,5,12,POTRERO DEL LLANO,AZCAPOTZALCO,CDMX
+7186,robo de vehiculo de pedales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,06/05/2020,2020,5,6,10,45,POPOTLA,MIGUEL HIDALGO,CDMX
+4665,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,CADAVER,Masculino,65,05/07/2020,2020,7,5,12,19,SAN BERNABÉ OCOTEPEC,LA MAGDALENA CONTRERAS,CDMX
+5884,daño en propiedad ajena intencional a bienes inmuebles,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,41,02/09/2020,2020,9,2,18,14,SAN BARTOLOMÉ XICOMULCO,MILPA ALTA,CDMX
+5545,robo a negocio sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,41,04/02/2020,2020,2,4,14,22,MAGDALENA DE LAS SALINAS,GUSTAVO A. MADERO,CDMX
+686,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,62,02/11/2020,2020,11,2,18,14,BUENOS AIRES,CUAUHTEMOC,CDMX
+5368,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,69,05/02/2020,2020,2,5,12,19,ROMERO DE TERREROS,COYOACAN,CDMX
+6891,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,05/05/2020,2020,5,5,12,19,LOMAS DE LOS CEDROS,ALVARO OBREGON,CDMX
+9859,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,06/07/2020,2020,7,6,10,45,POPULAR RASTRO,VENUSTIANO CARRANZA,CDMX
+583,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,48,01/02/2020,2020,2,1,5,12,CAMPAMENTO 2 DE OCTUBRE,IZTACALCO,CDMX
+8102,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,06/01/2020,2020,1,6,10,45,BARRIO SAN LUCAS,COYOACAN,CDMX
+531,robo de placa de automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,55,05/10/2020,2020,10,5,12,19,ÁLAMOS,BENITO JUAREZ,CDMX
+2963,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,47,05/07/2020,2020,7,5,12,19,ÁLAMOS,BENITO JUAREZ,CDMX
+6798,despojo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,05/04/2020,2020,4,5,12,19,AMPLIACIÓN PILOTO ADOLFO LÓPEZ MATEOS,ALVARO OBREGON,CDMX
+5581,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,50,02/09/2020,2020,9,2,18,14,CENTRO,CUAUHTEMOC,CDMX
+4744,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,71,03/07/2020,2020,7,3,17,18,AGRÍCOLA PANTITLAN,IZTACALCO,CDMX
+9983,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,03/03/2020,2020,3,3,17,18,SANTA MARÍA TEPEPAN,XOCHIMILCO,CDMX
+5122,robo a negocio sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,59,02/08/2020,2020,8,2,18,14,LEYES DE REFORMA 3A SECCIÓN,IZTAPALAPA,CDMX
+796,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/07/2020,2020,7,4,14,22,CUAUHTÉMOC,CUAUHTEMOC,CDMX
+6584,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,03/06/2020,2020,6,3,17,18,LOMAS DE CHAPULTEPEC I SECCIÓN,MIGUEL HIDALGO,CDMX
+855,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA,Femenino,44,06/09/2020,2020,9,6,10,45,TLALCOLIGIA,TLALPAN,CDMX
+756,robo a pasajero / conductor de vehiculo con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,05/04/2020,2020,4,5,12,19,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+6773,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/03/2020,2020,3,2,18,14,MERCED BALBUENA,VENUSTIANO CARRANZA,CDMX
+5305,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,18,05/08/2020,2020,8,5,12,19,PUEBLO SANTA FE,ALVARO OBREGON,CDMX
+5344,negacion del servicio publico,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,03/04/2020,2020,4,3,17,18,TRANSITO,CUAUHTEMOC,CDMX
+3684,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,69,01/03/2020,2020,3,1,5,12,CULHUACÁN CTM SECCIÓN V,COYOACAN,CDMX
+7508,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,65,02/06/2020,2020,6,2,18,14,LORETO,ALVARO OBREGON,CDMX
+926,despojo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,43,03/02/2020,2020,2,3,17,18,GRANJAS COAPA,TLALPAN,CDMX
+9966,robo de objetos,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,57,05/06/2020,2020,6,5,12,19,SAN PEDRO EL CHICO,GUSTAVO A. MADERO,CDMX
+6645,robo a transeunte conductor de taxi publico y privado con violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,45,06/04/2020,2020,4,6,10,45,LA ASUNCIÓN,IZTACALCO,CDMX
+4443,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,20,01/09/2020,2020,9,1,5,12,OLIVAR DEL CONDE 1A SECCIÓN,ALVARO OBREGON,CDMX
+2033,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,48,05/09/2020,2020,9,5,12,19,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+2536,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,20,03/07/2020,2020,7,3,17,18,MOCTEZUMA 2A SECCIÓN,VENUSTIANO CARRANZA,CDMX
+7125,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,47,03/12/2020,2020,12,3,17,18,COVE,ALVARO OBREGON,CDMX
+2844,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,19,05/10/2020,2020,10,5,12,19,EL PARQUE,VENUSTIANO CARRANZA,CDMX
+1009,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,81,05/09/2020,2020,9,5,12,19,LOS CIRUELOS,COYOACAN,CDMX
+6368,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,54,04/12/2020,2020,12,4,14,22,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+2632,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,02/02/2020,2020,2,2,18,14,POLANCO,MIGUEL HIDALGO,CDMX
+9185,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,01/07/2020,2020,7,1,5,12,PORTALES SUR,BENITO JUAREZ,CDMX
+3472,despojo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,42,01/12/2020,2020,12,1,5,12,NARVARTE,BENITO JUAREZ,CDMX
+4938,robo de placa de automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,53,06/12/2020,2020,12,6,10,45,DOCTORES,CUAUHTEMOC,CDMX
+5317,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,06/07/2020,2020,7,6,10,45,DEL RECREO,AZCAPOTZALCO,CDMX
+1484,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,47,03/09/2020,2020,9,3,17,18,CUCHILLA AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+2045,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,28,03/04/2020,2020,4,3,17,18,LOS REYES CULHUACÁN,IZTAPALAPA,CDMX
+1016,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,52,01/04/2020,2020,4,1,5,12,UNIDAD VICENTE GUERRERO,IZTAPALAPA,CDMX
+1387,robo de vehiculo de pedales,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,20,02/04/2020,2020,4,2,18,14,SANTA CRUZ DE LAS SALINAS,AZCAPOTZALCO,CDMX
+9412,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,02/03/2020,2020,3,2,18,14,DOCTORES,CUAUHTEMOC,CDMX
+3909,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,CADAVER,Masculino,60,02/07/2020,2020,7,2,18,14,EX-HACIENDA EL ROSARIO,AZCAPOTZALCO,CDMX
+4583,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/01/2020,2020,1,2,18,14,TLATILCO,AZCAPOTZALCO,CDMX
+1922,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,47,02/03/2020,2020,3,2,18,14,SAN PEDRO ZACATENCO,GUSTAVO A. MADERO,CDMX
+8573,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,02/05/2021,2021,5,2,12,51,LOMAS DE SOTELO,MIGUEL HIDALGO,CDMX
+7413,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,61,05/06/2021,2021,6,5,19,14,GUERRERO,CUAUHTEMOC,CDMX
+4008,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/03/2021,2021,3,2,12,51,SAN RAFAEL,CUAUHTEMOC,CDMX
+7726,lesiones culposas por transito vehicular,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,05/03/2021,2021,3,5,19,14,TACUBAYA,MIGUEL HIDALGO,CDMX
+6310,despojo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,05/02/2021,2021,2,5,19,14,CHINAMPAC DE JUÁREZ,IZTAPALAPA,CDMX
+3975,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,54,04/07/2021,2021,7,4,7,2,MARTÍN CARRERA,GUSTAVO A. MADERO,CDMX
+5927,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,44,04/06/2021,2021,6,4,7,2,CONSTITUCIÓN DE 1917,IZTAPALAPA,CDMX
+9176,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,02/04/2021,2021,4,2,12,51,LA PALMITA,ALVARO OBREGON,CDMX
+85,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,52,06/05/2021,2021,5,6,6,19,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+1386,robo de vehiculo de servicio particular con violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,04/02/2021,2021,2,4,7,2,CONSTITUCIÓN DE 1917,IZTAPALAPA,CDMX
+1781,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,42,05/11/2021,2021,11,5,19,14,DEL CARMEN,COYOACAN,CDMX
+212,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,06/08/2021,2021,8,6,6,19,EDUCACIÓN,COYOACAN,CDMX
+1074,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,28,01/06/2021,2021,6,1,12,19,SANTA ANA CENTRO,TLAHUAC,CDMX
+9305,robo a pasajero a bordo de transporte público con violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,33,06/08/2021,2021,8,6,6,19,SANTA CRUZ MEYEHUALCO,IZTAPALAPA,CDMX
+5318,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,54,04/09/2021,2021,9,4,7,2,UNIDAD VICENTE GUERRERO,IZTAPALAPA,CDMX
+5439,robo a pasajero a bordo de pesero colectivo con violencia,robo a pasajero a bordo de microbus con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,05/07/2021,2021,7,5,19,14,EL ROSARIO,AZCAPOTZALCO,CDMX
+9726,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,05/06/2021,2021,6,5,19,14,NARVARTE,BENITO JUAREZ,CDMX
+2858,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,DENUNCIANTE Y VICTIMA,Masculino,45,06/12/2021,2021,12,6,6,19,SAN LORENZO HUIPULCO,TLALPAN,CDMX
+2746,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,02/08/2021,2021,8,2,12,51,PEDREGAL DE SANTO DOMINGO,COYOACAN,CDMX
+9562,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,64,06/09/2021,2021,9,6,6,19,BELVEDERE AJUSCO,TLALPAN,CDMX
+4170,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,52,02/02/2021,2021,2,2,12,51,CENTRO,CUAUHTEMOC,CDMX
+8329,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,02/12/2021,2021,12,2,12,51,SAN RAFAEL,CUAUHTEMOC,CDMX
+711,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,49,05/10/2021,2021,10,5,19,14,NAPOLES,BENITO JUAREZ,CDMX
+8365,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,DENUNCIANTE Y VICTIMA,Masculino,31,05/01/2021,2021,1,5,19,14,LOMAS DE SAN LORENZO,IZTAPALAPA,CDMX
+5326,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,07/10/2021,2021,10,7,5,9,AJUSCO,COYOACAN,CDMX
+3512,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,LESIONADO,Masculino,49,03/03/2021,2021,3,3,20,7,VILLA QUIETUD,COYOACAN,CDMX
+6457,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,04/02/2021,2021,2,4,7,2,PALMITAS,IZTAPALAPA,CDMX
+1620,robo de vehiculo de servicio particular con violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,44,06/01/2021,2021,1,6,6,19,PARAJE SAN JUAN CERRO,IZTAPALAPA,CDMX
+5940,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,04/10/2021,2021,10,4,7,2,POPULAR SANTA TERESA,TLALPAN,CDMX
+9581,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,66,02/12/2021,2021,12,2,12,51,MORELOS,CUAUHTEMOC,CDMX
+9428,robo a transeunte en parques y mercados con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,06/04/2021,2021,4,6,6,19,OBSERVATORIO,MIGUEL HIDALGO,CDMX
+9348,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,64,06/05/2021,2021,5,6,6,19,2DA AMPLIACION BARRIO SAN MIGUEL (SAN FELIPE TERRE,IZTAPALAPA,CDMX
+6125,"robo a locales semifijos (puestos de alimentos,bebidas, enseres, periodicos,loteria, otros)",delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,40,02/12/2021,2021,12,2,12,51,TEPALCATES,IZTAPALAPA,CDMX
+7814,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,63,03/09/2021,2021,9,3,20,7,ZONA CENTRO,VENUSTIANO CARRANZA,CDMX
+4222,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,05/08/2021,2021,8,5,19,14,NIÑOS HÉROES,BENITO JUAREZ,CDMX
+5949,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,02/10/2021,2021,10,2,12,51,GABRIEL RAMOS MILLÁN SECCIÓN BRAMADERO,IZTACALCO,CDMX
+4802,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,07/10/2021,2021,10,7,5,9,PALO ALTO,CUAJIMALPA DE MORELOS,CDMX
+8686,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,07/03/2021,2021,3,7,5,9,SAN LORENZO LA CEBADA,XOCHIMILCO,CDMX
+1087,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/12/2021,2021,12,4,7,2,MORELOS,VENUSTIANO CARRANZA,CDMX
+8454,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,06/05/2021,2021,5,6,6,19,SANTA MARIA LA RIBERA,CUAUHTEMOC,CDMX
+2171,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,06/03/2021,2021,3,6,6,19,COPILCO EL BAJO,COYOACAN,CDMX
+1544,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,05/04/2021,2021,4,5,19,14,SAN JUAN DE ARAGÓN IV SECCIÓN,GUSTAVO A. MADERO,CDMX
+782,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,06/07/2021,2021,7,6,6,19,ALIANZA POPULAR REVOLUCIONARIA,COYOACAN,CDMX
+2128,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,60,02/11/2021,2021,11,2,12,51,NARVARTE,BENITO JUAREZ,CDMX
+5640,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,24,03/11/2021,2021,11,3,20,7,LA LOMA,TLAHUAC,CDMX
+8785,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,06/04/2021,2021,4,6,6,19,PEDREGAL DE SANTA URSULA,COYOACAN,CDMX
+7115,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,41,04/02/2021,2021,2,4,7,2,IZTACCIHUATL,BENITO JUAREZ,CDMX
+114,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,51,02/12/2021,2021,12,2,12,51,ROMA NORTE,CUAUHTEMOC,CDMX
+9351,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,04/08/2021,2021,8,4,7,2,MORELOS,VENUSTIANO CARRANZA,CDMX
+9281,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,02/12/2021,2021,12,2,12,51,UNIDAD VICENTE GUERRERO,IZTAPALAPA,CDMX
+8738,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,41,02/11/2021,2021,11,2,12,51,AGRÍCOLA PANTITLAN,IZTACALCO,CDMX
+6895,despojo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,07/01/2021,2021,1,7,5,9,ROSARIO TLALI,XOCHIMILCO,CDMX
+7839,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,21,06/03/2021,2021,3,6,6,19,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+8101,robo a pasajero a bordo de transporte público con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,46,04/06/2021,2021,6,4,7,2,PEDREGAL DE SAN NICOLÁS 2A SECCIÓN,TLALPAN,CDMX
+5376,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,02/02/2021,2021,2,2,12,51,PERALVILLO,CUAUHTEMOC,CDMX
+3721,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,05/10/2021,2021,10,5,19,14,CUCHILLA PANTITLAN,VENUSTIANO CARRANZA,CDMX
+7511,robo de documentos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,61,06/09/2021,2021,9,6,6,19,SAN JUAN DE ARAGÓN I SECCIÓN,GUSTAVO A. MADERO,CDMX
+9622,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,07/10/2021,2021,10,7,5,9,SANTA MARTHA ACATITLA,IZTAPALAPA,CDMX
+5842,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,46,02/03/2021,2021,3,2,12,51,UNIDAD MORELOS,VENUSTIANO CARRANZA,CDMX
+8595,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,01/12/2021,2021,12,1,12,19,1A AMPLIACIÓN PRESIDENTES,ALVARO OBREGON,CDMX
+2577,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,54,03/10/2021,2021,10,3,20,7,SAN JUAN DE ARAGÓN IV SECCIÓN,GUSTAVO A. MADERO,CDMX
+1582,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,46,05/06/2021,2021,6,5,19,14,GRANJAS COAPA,TLALPAN,CDMX
+2859,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,02/10/2021,2021,10,2,12,51,GENERAL IGNACIO ZARAGOZA,VENUSTIANO CARRANZA,CDMX
+4631,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,01/12/2021,2021,12,1,12,19,TOLTECA,ALVARO OBREGON,CDMX
+7289,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,02/12/2021,2021,12,2,12,51,SAN RAFAEL,CUAUHTEMOC,CDMX
+3346,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,04/11/2021,2021,11,4,7,2,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+9515,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,28,04/09/2021,2021,9,4,7,2,CENTRO,CUAUHTEMOC,CDMX
+1700,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,36,05/06/2021,2021,6,5,19,14,EMILIANO ZAPATA,GUSTAVO A. MADERO,CDMX
+4433,despojo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,54,04/05/2021,2021,5,4,7,2,LOS ARCOS,TLALPAN,CDMX
+3568,fraude,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,57,01/10/2021,2021,10,1,12,19,CIUDAD JARDÍN,COYOACAN,CDMX
+5789,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,48,01/09/2021,2021,9,1,12,19,ROMA SUR,CUAUHTEMOC,CDMX
+623,robo a pasajero / conductor de vehiculo con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,21,02/02/2021,2021,2,2,12,51,SAN LUCAS,IZTAPALAPA,CDMX
+9507,robo a pasajero / conductor de vehiculo con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,03/05/2021,2021,5,3,20,7,LOMAS DE VISTA HERMOSA,CUAJIMALPA DE MORELOS,CDMX
+4485,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,24,04/06/2021,2021,6,4,7,2,NARVARTE,BENITO JUAREZ,CDMX
+1146,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,04/03/2021,2021,3,4,7,2,DESARROLLO URBANO QUETZALCOATL,IZTAPALAPA,CDMX
+1031,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,49,04/08/2021,2021,8,4,7,2,EL PARAÍSO,IZTAPALAPA,CDMX
+7267,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,02/01/2021,2021,1,2,12,51,DEL RECREO,AZCAPOTZALCO,CDMX
+8744,"robo s/v dentro de negocios, autoservicios, conveniencia",delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,43,05/10/2021,2021,10,5,19,14,SAN JOSÉ DEL OLIVAR,ALVARO OBREGON,CDMX
+593,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,53,05/01/2021,2021,1,5,19,14,ROMERO RUBIO,VENUSTIANO CARRANZA,CDMX
+418,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,36,04/02/2021,2021,2,4,7,2,JUÁREZ,CUAUHTEMOC,CDMX
+7999,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,48,02/12/2021,2021,12,2,12,51,CENTRO,CUAUHTEMOC,CDMX
+7326,robo a pasajero a bordo de transporte público sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,32,04/02/2021,2021,2,4,7,2,UNIDAD CUITLAHUAC,AZCAPOTZALCO,CDMX
+8915,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,21,04/09/2021,2021,9,4,7,2,EL ROSAL,LA MAGDALENA CONTRERAS,CDMX
+2619,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,49,06/09/2021,2021,9,6,6,19,CRUZTITLA (SAN ANTONIO TECOMITL),MILPA ALTA,CDMX
+5709,robo a transeunte saliendo del cajero con violencia,robo a cuentahabiente saliendo del cajero con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/12/2021,2021,12,2,12,51,SANTA MARIA LA RIBERA,CUAUHTEMOC,CDMX
+3499,robo a transeunte en parques y mercados con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,04/03/2021,2021,3,4,7,2,NARVARTE,BENITO JUAREZ,CDMX
+9089,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,67,02/05/2021,2021,5,2,12,51,LOMAS DE PLATEROS,ALVARO OBREGON,CDMX
+4212,robo a transeunte en parques y mercados con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,24,04/04/2021,2021,4,4,7,2,PLAZA COAPA,TLALPAN,CDMX
+7520,ejercicio ilegal y abandono del servicio publico,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/10/2021,2021,10,4,7,2,SAN MATEO XALPA,XOCHIMILCO,CDMX
+9488,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,48,07/02/2021,2021,2,7,5,9,HUÍCHAPAN,MIGUEL HIDALGO,CDMX
+1108,disparos de arma de fuego,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,22,01/11/2021,2021,11,1,12,19,ATLAMPA,CUAUHTEMOC,CDMX
+1522,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,06/03/2021,2021,3,6,6,19,SAN ANDRÉS TOTOLTEPEC,TLALPAN,CDMX
+6869,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,29,01/01/2021,2021,1,1,12,19,GENERAL IGNACIO ZARAGOZA,VENUSTIANO CARRANZA,CDMX
+5787,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,07/03/2021,2021,3,7,5,9,SANTIAGO ACAHUALTEPEC,IZTAPALAPA,CDMX
+5168,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/01/2021,2021,1,4,7,2,CUCHILLA AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+8921,ejercicio ilegal y abandono del servicio publico,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,61,05/01/2021,2021,1,5,19,14,DOCTORES,CUAUHTEMOC,CDMX
+9385,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,03/03/2021,2021,3,3,20,7,ALBERT,BENITO JUAREZ,CDMX
+2451,daño en propiedad ajena culposa por tránsito vehicular a bienes inmuebles,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,79,06/02/2021,2021,2,6,6,19,LOS ÁNGELES APANOAYA,IZTAPALAPA,CDMX
+5959,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,28,02/10/2021,2021,10,2,12,51,EL TRIANGULO,IZTAPALAPA,CDMX
+9767,robo de dinero,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,04/12/2021,2021,12,4,7,2,PEDREGAL DE SANTO DOMINGO,COYOACAN,CDMX
+5909,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,02/04/2021,2021,4,2,12,51,SAN MIGUEL TOPILEJO,TLALPAN,CDMX
+2541,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,02/11/2021,2021,11,2,12,51,NARCISO BASSOLS,GUSTAVO A. MADERO,CDMX
+6264,acoso sexual,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,27,05/02/2021,2021,2,5,19,14,COCOYOTES,GUSTAVO A. MADERO,CDMX
+5859,perdida de la vida por suicidio,hecho no delictivo,HECHO NO DELICTIVO,DENUNCIANTE Y VICTIMA,Masculino,35,01/06/2021,2021,6,1,12,19,BARRIO SAN ESTEBAN,XOCHIMILCO,CDMX
+6085,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,28,03/07/2021,2021,7,3,20,7,MILITAR MARTE,IZTACALCO,CDMX
+285,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,47,04/02/2021,2021,2,4,7,2,TLALPAN CENTRO I,TLALPAN,CDMX
+1625,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,01/03/2021,2021,3,1,12,19,CUMBRES DE TEPETONGO,TLALPAN,CDMX
+6591,lesiones intencionales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,80,07/10/2021,2021,10,7,5,9,CHIMILLI,TLALPAN,CDMX
+2711,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,27,06/11/2021,2021,11,6,6,19,CENTRAL DE ABASTO,IZTAPALAPA,CDMX
+4553,robo de placa de automovil,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,60,04/02/2021,2021,2,4,7,2,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+7012,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,07/04/2021,2021,4,7,5,9,CONSEJO AGRARISTA MEXICANO,IZTAPALAPA,CDMX
+3263,robo a pasajero a bordo de pesero colectivo con violencia,robo a pasajero a bordo de microbus con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,28,07/05/2021,2021,5,7,5,9,CENTRO,CUAUHTEMOC,CDMX
+6768,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,44,02/03/2021,2021,3,2,12,51,BOSQUES DE TETLAMEYA,COYOACAN,CDMX
+5495,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/01/2021,2021,1,2,12,51,SAN RAFAEL,CUAUHTEMOC,CDMX
+8426,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,CADAVER,Masculino,20,05/11/2021,2021,11,5,19,14,INDUSTRIAL,GUSTAVO A. MADERO,CDMX
+5247,homicidio por arma de fuego,homicidio doloso,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,02/10/2021,2021,10,2,12,51,SAN FELIPE DE JESÚS,GUSTAVO A. MADERO,CDMX
+1510,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,05/06/2022,2022,6,5,13,39,SAN PEDRO DE LOS PINOS,BENITO JUAREZ,CDMX
+5735,falsedad ante autoridades,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,06/11/2022,2022,11,6,11,2,DOCTORES,CUAUHTEMOC,CDMX
+8608,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,29,05/12/2022,2022,12,5,13,39,SAN LUCAS XOCHIMANCA,XOCHIMILCO,CDMX
+9557,perdida de la vida por otras causas,hecho no delictivo,HECHOS NO DELICTIVOS,CADAVER,Masculino,38,05/10/2022,2022,10,5,13,39,PARAJE ZACATEPEC,IZTAPALAPA,CDMX
+6963,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,54,03/09/2022,2022,9,3,6,40,FUENTES DEL PEDREGAL,TLALPAN,CDMX
+4688,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,44,02/09/2022,2022,9,2,8,44,MARTÍN CARRERA,GUSTAVO A. MADERO,CDMX
+590,falsedad ante autoridades,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,02/08/2022,2022,8,2,8,44,DOCTORES,CUAUHTEMOC,CDMX
+4224,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,04/07/2022,2022,7,4,2,12,VILLA CENTRO AMERICANA,TLAHUAC,CDMX
+8263,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,50,05/03/2022,2022,3,5,13,39,SELENE 1A. SECCION,TLAHUAC,CDMX
+7916,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,50,03/12/2022,2022,12,3,6,40,TEPALCATES,IZTAPALAPA,CDMX
+7216,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,03/06/2022,2022,6,3,6,40,BUENAVISTA,IZTAPALAPA,CDMX
+7148,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,41,05/02/2022,2022,2,5,13,39,NARVARTE,BENITO JUAREZ,CDMX
+5322,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,04/07/2022,2022,7,4,2,12,HÉROES DE PADIERNA,TLALPAN,CDMX
+8082,robo a transeunte en hotel con violencia,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,20,04/10/2022,2022,10,4,2,12,GUERRERO,CUAUHTEMOC,CDMX
+6742,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,05/09/2022,2022,9,5,13,39,ÁLAMOS,BENITO JUAREZ,CDMX
+7364,robo de vehiculo de pedales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,03/07/2022,2022,7,3,6,40,ROMA NORTE,CUAUHTEMOC,CDMX
+9199,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,47,05/06/2022,2022,6,5,13,39,HÉROES DE PADIERNA,TLALPAN,CDMX
+5227,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,48,04/11/2022,2022,11,4,2,12,GUADALUPE INN,ALVARO OBREGON,CDMX
+3729,robo de objetos,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,04/11/2022,2022,11,4,2,12,SAN ANTONIO CULHUACÁN,IZTAPALAPA,CDMX
+9030,robo de vehiculo de servicio particular con violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,01/06/2022,2022,6,1,12,40,ZONA URBANA EJIDAL SANTA MARIA AZTAHUACAN,IZTAPALAPA,CDMX
+8267,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,02/11/2022,2022,11,2,8,44,LOS REYES CULHUACÁN,IZTAPALAPA,CDMX
+4148,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,50,05/06/2022,2022,6,5,13,39,SANTIAGO TULYEHUALCO - PUEBLO,XOCHIMILCO,CDMX
+2982,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,42,04/09/2022,2022,9,4,2,12,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+754,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,70,03/09/2022,2022,9,3,6,40,CENTRO,CUAUHTEMOC,CDMX
+2611,robo a negocio con violencia,robo a negocio con violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,52,06/05/2022,2022,5,6,11,2,PORTALES SUR,BENITO JUAREZ,CDMX
+2958,usurpación de identidad,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,04/11/2022,2022,11,4,2,12,SAN DIEGO CHURUBUSCO,COYOACAN,CDMX
+9301,"robo s/v dentro de negocios, autoservicios, conveniencia",delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,05/05/2022,2022,5,5,13,39,CUAUHTÉMOC,CUAUHTEMOC,CDMX
+6766,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,06/07/2022,2022,7,6,11,2,CARLOS ZAPATA VELA,IZTACALCO,CDMX
+3524,robo a transeunte saliendo del cajero con violencia,robo a cuentahabiente saliendo del cajero con violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,55,05/03/2022,2022,3,5,13,39,CAMPESTRE CHURUBUSCO,COYOACAN,CDMX
+9474,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,16,01/09/2022,2022,9,1,12,40,CUCHILLA DEL TESORO,GUSTAVO A. MADERO,CDMX
+2986,cohecho,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,43,03/12/2022,2022,12,3,6,40,LOMAS DE SANTA FE,CUAJIMALPA DE MORELOS,CDMX
+8130,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,04/02/2022,2022,2,4,2,12,ARENAL,AZCAPOTZALCO,CDMX
+3127,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,05/08/2022,2022,8,5,13,39,LETRÁN VALLE,BENITO JUAREZ,CDMX
+8465,daño en propiedad ajena culposa,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,04/11/2022,2022,11,4,2,12,ZONA CENTRO,VENUSTIANO CARRANZA,CDMX
+265,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,04/06/2022,2022,6,4,2,12,ZAPOTLA,IZTACALCO,CDMX
+9080,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,04/06/2022,2022,6,4,2,12,SAN PEDRO DE LOS PINOS,BENITO JUAREZ,CDMX
+2020,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,06/10/2022,2022,10,6,11,2,BARRIO SAN PEDRO,XOCHIMILCO,CDMX
+4959,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,03/04/2022,2022,4,3,6,40,CENTRO,CUAUHTEMOC,CDMX
+1803,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,06/06/2022,2022,6,6,11,2,GUERRERO,CUAUHTEMOC,CDMX
+4782,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,04/09/2022,2022,9,4,2,12,PENSIL NORTE,MIGUEL HIDALGO,CDMX
+7863,robo de placa de automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,55,05/11/2022,2022,11,5,13,39,SANTO TOMAS,AZCAPOTZALCO,CDMX
+7483,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,34,04/07/2022,2022,7,4,2,12,ESCUADRÓN 201,IZTAPALAPA,CDMX
+2901,robo de documentos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,30,05/07/2022,2022,7,5,13,39,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+4441,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,05/07/2022,2022,7,5,13,39,GERTRUDIS SÁNCHEZ 2A SECCIÓN,GUSTAVO A. MADERO,CDMX
+518,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,02/02/2022,2022,2,2,8,44,OBRERA,CUAUHTEMOC,CDMX
+3570,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,63,03/12/2022,2022,12,3,6,40,SANTA MARIA LA RIBERA,CUAUHTEMOC,CDMX
+5977,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,03/01/2022,2022,1,3,6,40,DOCTORES,CUAUHTEMOC,CDMX
+875,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,61,03/02/2022,2022,2,3,6,40,SANTA URSULA COAPA,COYOACAN,CDMX
+43,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,02/09/2022,2022,9,2,8,44,PRO-HOGAR,AZCAPOTZALCO,CDMX
+3299,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,04/03/2022,2022,3,4,2,12,TEZOZOMOC,AZCAPOTZALCO,CDMX
+3077,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,24,02/02/2022,2022,2,2,8,44,EL PARAÍSO,IZTAPALAPA,CDMX
+1329,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,29,05/06/2022,2022,6,5,13,39,AVANTE,COYOACAN,CDMX
+2224,usurpación de identidad,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,03/05/2022,2022,5,3,6,40,SANTA MARIA LA RIBERA,CUAUHTEMOC,CDMX
+7153,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,04/02/2022,2022,2,4,2,12,SANTA MARTHA ACATITLA NORTE,IZTAPALAPA,CDMX
+3997,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,59,04/11/2022,2022,11,4,2,12,EUZKADI,AZCAPOTZALCO,CDMX
+8531,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,56,03/05/2022,2022,5,3,6,40,NONOALCO TLATELOLCO,CUAUHTEMOC,CDMX
+4911,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,33,04/07/2022,2022,7,4,2,12,RESIDENCIAL ZACATENCO,GUSTAVO A. MADERO,CDMX
+4449,robo a transeunte en negocio con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,50,02/12/2022,2022,12,2,8,44,PRO-HOGAR,AZCAPOTZALCO,CDMX
+3201,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,04/04/2022,2022,4,4,2,12,ROMA NORTE,CUAUHTEMOC,CDMX
+4082,falsedad ante autoridades,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,06/11/2022,2022,11,6,11,2,DOCTORES,CUAUHTEMOC,CDMX
+9749,robo de dinero,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,24,03/09/2022,2022,9,3,6,40,NONOALCO TLATELOLCO,CUAUHTEMOC,CDMX
+9268,personas extraviadas y ausentes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,05/02/2022,2022,2,5,13,39,SANTIAGO NORTE,TLAHUAC,CDMX
+7823,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,05/12/2022,2022,12,5,13,39,NARVARTE,BENITO JUAREZ,CDMX
+1832,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,04/02/2022,2022,2,4,2,12,INDUSTRIAL VALLEJO,AZCAPOTZALCO,CDMX
+9503,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,33,04/10/2022,2022,10,4,2,12,POPOTLA,MIGUEL HIDALGO,CDMX
+1716,robo a transeunte a bordo de taxi publico y privado sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,50,05/06/2022,2022,6,5,13,39,CENTRO,CUAUHTEMOC,CDMX
+4136,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,54,05/05/2022,2022,5,5,13,39,ROMA SUR,CUAUHTEMOC,CDMX
+1246,robo de vehiculo de servicio público sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,CADAVER,Masculino,38,02/02/2022,2022,2,2,8,44,BUENAVISTA,IZTAPALAPA,CDMX
+3892,usurpación de identidad,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,52,05/04/2022,2022,4,5,13,39,LETRÁN VALLE,BENITO JUAREZ,CDMX
+4557,usurpación de identidad,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,03/11/2022,2022,11,3,6,40,CULHUACÁN CTM SECCIÓN VII,COYOACAN,CDMX
+6419,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,42,05/04/2022,2022,4,5,13,39,SAN MIGUEL TOPILEJO,TLALPAN,CDMX
+4407,fraude,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,56,03/02/2022,2022,2,3,6,40,JUÁREZ,CUAUHTEMOC,CDMX
+8057,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,04/03/2022,2022,3,4,2,12,ANAHUAC,MIGUEL HIDALGO,CDMX
+6922,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,04/07/2022,2022,7,4,2,12,INTEGRACIÓN LATINOAMERICANA,COYOACAN,CDMX
+525,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,36,02/02/2022,2022,2,2,8,44,AMPLIACIÓN CASAS ALEMÁN,GUSTAVO A. MADERO,CDMX
+4864,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,30,03/09/2022,2022,9,3,6,40,SAN JUAN XALPA,IZTAPALAPA,CDMX
+2890,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,29,04/11/2022,2022,11,4,2,12,PROGRESO NACIONAL,GUSTAVO A. MADERO,CDMX
+1131,cobranza ilegitima,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,06/07/2022,2022,7,6,11,2,SAN BERNABÉ OCOTEPEC,LA MAGDALENA CONTRERAS,CDMX
+2273,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,36,04/09/2022,2022,9,4,2,12,SANTA MARÍA NONOALCO,ALVARO OBREGON,CDMX
+3443,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,03/04/2022,2022,4,3,6,40,DEL CARMEN,COYOACAN,CDMX
+1566,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,01/10/2022,2022,10,1,12,40,OLIVAR DEL CONDE 2A SECCIÓN,ALVARO OBREGON,CDMX
+2834,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,01/04/2022,2022,4,1,12,40,SANTA URSULA COAPA,COYOACAN,CDMX
+2304,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,04/08/2022,2022,8,4,2,12,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+1876,usurpación de identidad,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,47,05/10/2022,2022,10,5,13,39,GABRIEL RAMOS MILLÁN SECCIÓN BRAMADERO,IZTACALCO,CDMX
+9898,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,35,05/07/2022,2022,7,5,13,39,QUIAHUATLA,TLAHUAC,CDMX
+4,robo a pasajero a bordo de metro sin violencia,robo a pasajero a bordo del metro con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,57,03/08/2022,2022,8,3,6,40,GUERRERO,CUAUHTEMOC,CDMX
+7824,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,60,03/12/2022,2022,12,3,6,40,NAPOLES,BENITO JUAREZ,CDMX
+1750,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,05/03/2022,2022,3,5,13,39,DEL CARMEN,BENITO JUAREZ,CDMX
+1872,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,05/10/2022,2022,10,5,13,39,OLIVAR DE LOS PADRES,ALVARO OBREGON,CDMX
+1465,despojo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,66,04/11/2022,2022,11,4,2,12,JUAN ESCUTIA,IZTAPALAPA,CDMX
+4932,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,03/04/2022,2022,4,3,6,40,PRESIDENTES EJIDALES,COYOACAN,CDMX
+4740,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,01/11/2022,2022,11,1,12,40,CENTRO,CUAUHTEMOC,CDMX
+9769,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Femenino,19,06/10/2022,2022,10,6,11,2,SAN PEDRO DE LOS PINOS,BENITO JUAREZ,CDMX
+7162,daño en propiedad ajena culposa,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,05/09/2022,2022,9,5,13,39,SAN RAFAEL,CUAUHTEMOC,CDMX
+943,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA,Femenino,24,06/12/2022,2022,12,6,11,2,JARDÍN BALBUENA,VENUSTIANO CARRANZA,CDMX
+3707,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,18,02/04/2022,2022,4,2,8,44,SAN GREGORIO ATLAPULCO,XOCHIMILCO,CDMX
+6179,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,46,06/01/2022,2022,1,6,11,2,MIGUEL HIDALGO 2A SECCIÓN,TLALPAN,CDMX
+3557,abuso de confianza,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,52,03/08/2022,2022,8,3,6,40,SAN JERÓNIMO LÍDICE,LA MAGDALENA CONTRERAS,CDMX
+4977,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,06/06/2022,2022,6,6,11,2,PRO-HOGAR,AZCAPOTZALCO,CDMX
+4774,amenazas,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,17,04/08/2022,2022,8,4,2,12,CAMPAMENTO 2 DE OCTUBRE,IZTACALCO,CDMX
+4106,ataque a las vias generales de comunicación,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,02/03/2022,2022,3,2,8,44,JUÁREZ,CUAUHTEMOC,CDMX
+3807,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,34,03/10/2022,2022,10,3,6,40,BARRIO EL CAPULÍN,TLALPAN,CDMX
+3083,falsificacion o alteracion y uso indebido de documentos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,28,04/04/2022,2022,4,4,2,12,GRANJAS MODERNAS,GUSTAVO A. MADERO,CDMX
+6042,perdida de la vida por suicidio,hecho no delictivo,HECHOS NO DELICTIVOS,VICTIMA Y DENUNCIANTE,Masculino,79,01/05/2022,2022,5,1,12,40,HÉROE DE NACOZARI,GUSTAVO A. MADERO,CDMX
+9116,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,41,04/02/2022,2022,2,4,2,12,20 DE NOVIEMBRE,VENUSTIANO CARRANZA,CDMX
+3840,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,06/10/2022,2022,10,6,11,2,SAN JOSÉ ACULCO,IZTAPALAPA,CDMX
+1279,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,01/07/2022,2022,7,1,12,40,LOMAS DE ZARAGOZA,IZTAPALAPA,CDMX
+5805,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,03/03/2022,2022,3,3,6,40,MESA DE LOS HORNOS,TLALPAN,CDMX
+7116,robo de motocicleta con violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA,Masculino,18,05/07/2022,2022,7,5,13,39,DESARROLLO URBANO QUETZALCOATL,IZTAPALAPA,CDMX
+5341,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,04/05/2022,2022,5,4,2,12,SANTA CRUZ ACALPIXCA - PUEBLO,XOCHIMILCO,CDMX
+3381,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,04/03/2022,2022,3,4,2,12,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+5514,despojo,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,03/02/2022,2022,2,3,6,40,ANAHUAC,MIGUEL HIDALGO,CDMX
+2248,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,26,01/10/2022,2022,10,1,12,40,SAN JERÓNIMO LÍDICE,LA MAGDALENA CONTRERAS,CDMX
+8976,ataque a las vias generales de comunicación,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,02/06/2022,2022,6,2,8,44,CUAUHTÉMOC,CUAUHTEMOC,CDMX
+380,perdida de la vida por otras causas,hecho no delictivo,HECHOS NO DELICTIVOS,CADAVER,Masculino,38,03/08/2022,2022,8,3,6,40,SAN JUAN (SAN PABLO OZTOTEPEC),MILPA ALTA,CDMX
+3934,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,04/03/2022,2022,3,4,2,12,HIDALGO,ALVARO OBREGON,CDMX
+1129,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,30,04/01/2023,2023,1,4,19,52,SAN PEDRO MÁRTIR,TLALPAN,CDMX
+3313,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,04/10/2023,2023,10,4,19,52,OBRERO POPULAR,AZCAPOTZALCO,CDMX
+4751,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,04/10/2023,2023,10,4,19,52,CAMINO REAL DE TETELPAN,ALVARO OBREGON,CDMX
+4720,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,03/05/2023,2023,5,3,23,33,SAN JUAN,BENITO JUAREZ,CDMX
+5374,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,04/03/2023,2023,3,4,19,52,UNIDAD VICENTE GUERRERO,IZTAPALAPA,CDMX
+8463,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,28,02/12/2023,2023,12,2,21,13,SANTA ISABEL TOLA,GUSTAVO A. MADERO,CDMX
+8385,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,55,02/08/2023,2023,8,2,21,13,LEYES DE REFORMA 3A SECCIÓN,IZTAPALAPA,CDMX
+9886,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,04/08/2023,2023,8,4,19,52,GABRIEL RAMOS MILLÁN SECCIÓN BRAMADERO,IZTACALCO,CDMX
+1370,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,51,02/05/2023,2023,5,2,21,13,SAN MARCOS NORTE,XOCHIMILCO,CDMX
+6941,amenazas,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,56,03/10/2023,2023,10,3,23,33,GRANJAS MÉXICO,IZTACALCO,CDMX
+4891,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,04/08/2023,2023,8,4,19,52,AMPLIACIÓN GABRIEL RAMOS MILLÁN,IZTACALCO,CDMX
+1767,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,02/11/2023,2023,11,2,21,13,SANTA ANITA,IZTACALCO,CDMX
+5065,violencia familiar,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,04/05/2023,2023,5,4,19,52,CAMPAMENTO 2 DE OCTUBRE,IZTACALCO,CDMX
+6003,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,03/10/2023,2023,10,3,23,33,MIGUEL HIDALGO 2A SECCIÓN,TLALPAN,CDMX
+9873,usurpación de identidad,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,02/10/2023,2023,10,2,21,13,SAN RAFAEL,CUAUHTEMOC,CDMX
+6978,violacion equiparada,violación,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,01/11/2023,2023,11,1,23,24,TABACALERA,CUAUHTEMOC,CDMX
+7140,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,51,04/11/2023,2023,11,4,19,52,NARCISO BASSOLS,GUSTAVO A. MADERO,CDMX
+9083,usurpación de identidad,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,49,04/01/2023,2023,1,4,19,52,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+5846,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,03/04/2023,2023,4,3,23,33,COPILCO EL BAJO,COYOACAN,CDMX
+7506,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,40,02/10/2023,2023,10,2,21,13,5O TRAMO 20 DE NOVIEMBRE,VENUSTIANO CARRANZA,CDMX
+9462,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,64,01/02/2023,2023,2,1,23,24,HIPÓDROMO,MIGUEL HIDALGO,CDMX
+914,sustracción de menores,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,1,04/12/2023,2023,12,4,19,52,SAN SIMÓN TICUMAC,BENITO JUAREZ,CDMX
+4951,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,24,01/08/2023,2023,8,1,23,24,SAN LORENZO TEZONCO,IZTAPALAPA,CDMX
+2938,responsabilidad profesional y tecnica,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,02/03/2023,2023,3,2,21,13,SAN JUAN DE ARAGÓN,GUSTAVO A. MADERO,CDMX
+1022,robo de placa de automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,04/06/2023,2023,6,4,19,52,JOSÉ LÓPEZ PORTILLO,IZTAPALAPA,CDMX
+4521,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,01/12/2023,2023,12,1,23,24,SAN PEDRO DE LOS PINOS,BENITO JUAREZ,CDMX
+4847,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,03/07/2023,2023,7,3,23,33,TLALMILLE,TLALPAN,CDMX
+4034,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,61,04/09/2023,2023,9,4,19,52,SANTA MARIA NONOALCO,BENITO JUAREZ,CDMX
+4412,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,02/04/2023,2023,4,2,21,13,ADOLFO RUIZ CORTINES,COYOACAN,CDMX
+9358,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,36,03/07/2023,2023,7,3,23,33,ZONA URBANA EJIDAL SANTA MARIA TOMATLAN,IZTAPALAPA,CDMX
+3936,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,27,02/10/2023,2023,10,2,21,13,TLAXPANA,MIGUEL HIDALGO,CDMX
+900,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,02/04/2023,2023,4,2,21,13,TORRE BLANCA,MIGUEL HIDALGO,CDMX
+123,lesiones culposas por transito vehicular,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,03/02/2023,2023,2,3,23,33,SANTA MARTHA ACATITLA,IZTAPALAPA,CDMX
+497,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,02/05/2023,2023,5,2,21,13,LOS CIPRESES,COYOACAN,CDMX
+7950,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,27,03/04/2023,2023,4,3,23,33,LOMAS DE CAPULA,ALVARO OBREGON,CDMX
+5881,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,03/04/2023,2023,4,3,23,33,VICTORIA DE LAS DEMOCRACIAS,AZCAPOTZALCO,CDMX
+4526,omision de auxilio o de cuidado,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/12/2023,2023,12,3,23,33,TLALPAN CENTRO II,TLALPAN,CDMX
+4759,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,23,03/05/2023,2023,5,3,23,33,PRO-HOGAR,AZCAPOTZALCO,CDMX
+3072,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,24,03/11/2023,2023,11,3,23,33,AJUSCO,COYOACAN,CDMX
+8648,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,02/05/2023,2023,5,2,21,13,PEDREGAL DE SANTO DOMINGO,COYOACAN,CDMX
+5995,personas extraviadas y ausentes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,02/11/2023,2023,11,2,21,13,JUAN GONZÁLEZ ROMERO,GUSTAVO A. MADERO,CDMX
+6883,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,34,02/12/2023,2023,12,2,21,13,PASTEROS,AZCAPOTZALCO,CDMX
+3754,usurpación de identidad,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,03/02/2023,2023,2,3,23,33,VALLE DE SAN LORENZO,IZTAPALAPA,CDMX
+1168,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,02/05/2023,2023,5,2,21,13,GRANJAS MÉXICO,IZTACALCO,CDMX
+8206,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,26,04/07/2023,2023,7,4,19,52,SELENE 2A. SECCION,TLAHUAC,CDMX
+5987,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,25,03/12/2023,2023,12,3,23,33,CITLALLI,IZTAPALAPA,CDMX
+155,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,46,01/03/2023,2023,3,1,23,24,ESCANDÓN I SECCIÓN,MIGUEL HIDALGO,CDMX
+2544,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA,Femenino,44,03/08/2023,2023,8,3,23,33,OLIVAR DE LOS PADRES,ALVARO OBREGON,CDMX
+6593,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,26,02/08/2023,2023,8,2,21,13,TABLAS DE SAN AGUSTÍN,GUSTAVO A. MADERO,CDMX
+2246,acoso sexual,delito de bajo impacto,FUERO COMUN,CADAVER,Femenino,19,04/09/2023,2023,9,4,19,52,SANTIAGO,TLAHUAC,CDMX
+8300,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,53,04/05/2023,2023,5,4,19,52,SANTA CRUZ ATOYAC,BENITO JUAREZ,CDMX
+8711,robo de documentos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,04/07/2023,2023,7,4,19,52,TACUBAYA,MIGUEL HIDALGO,CDMX
+5188,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,52,01/12/2023,2023,12,1,23,24,SANTO TOMAS,MIGUEL HIDALGO,CDMX
+3525,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,24,02/08/2023,2023,8,2,21,13,BUENOS AIRES,CUAUHTEMOC,CDMX
+3193,aborto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,01/02/2023,2023,2,1,23,24,LA MALINCHE,LA MAGDALENA CONTRERAS,CDMX
+2476,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,48,02/11/2023,2023,11,2,21,13,SANTA CRUZ ATOYAC,BENITO JUAREZ,CDMX
+8596,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,61,03/05/2023,2023,5,3,23,33,SAN ANDRÉS,AZCAPOTZALCO,CDMX
+1439,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,56,03/03/2023,2023,3,3,23,33,SAN JUAN DE ARAGÓN IV SECCIÓN,GUSTAVO A. MADERO,CDMX
+4493,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,01/05/2023,2023,5,1,23,24,SAN FELIPE DE JESÚS,GUSTAVO A. MADERO,CDMX
+4051,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,29,03/03/2023,2023,3,3,23,33,LA PILA,CUAJIMALPA DE MORELOS,CDMX
+577,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,75,03/07/2023,2023,7,3,23,33,CENTRO,CUAUHTEMOC,CDMX
+3320,amenazas,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,60,03/02/2023,2023,2,3,23,33,VILLA GUSTAVO A. MADERO,GUSTAVO A. MADERO,CDMX
+6105,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,30,03/02/2023,2023,2,3,23,33,CHINAMPAC DE JUÁREZ,IZTAPALAPA,CDMX
+852,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,52,03/03/2023,2023,3,3,23,33,CENTRAL DE ABASTO,IZTAPALAPA,CDMX
+5570,despojo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,04/11/2023,2023,11,4,19,52,JARDÍN BALBUENA,VENUSTIANO CARRANZA,CDMX
+8110,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,03/04/2023,2023,4,3,23,33,JESÚS DEL MONTE,CUAJIMALPA DE MORELOS,CDMX
+3357,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,50,01/06/2023,2023,6,1,23,24,AÑO DE JUÁREZ,IZTAPALAPA,CDMX
+5687,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,34,03/03/2023,2023,3,3,23,33,HIPÓDROMO,CUAUHTEMOC,CDMX
+1126,robo a pasajero en trolebus sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,40,03/01/2023,2023,1,3,23,33,DOCTORES,CUAUHTEMOC,CDMX
+1694,ejercicio ilegal y abandono del servicio publico,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/01/2023,2023,1,3,23,33,CENTRO,CUAUHTEMOC,CDMX
+4708,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,19,04/02/2023,2023,2,4,19,52,PURÍSIMA ATLAZOLPA,IZTAPALAPA,CDMX
+3129,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,46,03/06/2023,2023,6,3,23,33,SANTA MARIA AZTAHUACAN,IZTAPALAPA,CDMX
+4306,abuso de confianza,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,01/02/2023,2023,2,1,23,24,SAN JUAN DE ARAGÓN VI SECCIÓN,GUSTAVO A. MADERO,CDMX
+3333,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,21,03/09/2023,2023,9,3,23,33,PEDREGAL DE SAN NICOLÁS 2A SECCIÓN,TLALPAN,CDMX
+2100,discriminacion,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,02/06/2023,2023,6,2,21,13,DOCTORES,CUAUHTEMOC,CDMX
+8118,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA,Masculino,10,04/11/2023,2023,11,4,19,52,LA RAZA,AZCAPOTZALCO,CDMX
+3666,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,44,03/06/2023,2023,6,3,23,33,SANTA MARTHA ACATITLA NORTE,IZTAPALAPA,CDMX
+1758,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,02/06/2023,2023,6,2,21,13,SAN JUAN,BENITO JUAREZ,CDMX
+5896,contra el cumplimiento de la obligacion alimentaria,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,3,02/12/2023,2023,12,2,21,13,CENTRO,CUAUHTEMOC,CDMX
+5782,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,29,04/12/2023,2023,12,4,19,52,OBSERVATORIO,MIGUEL HIDALGO,CDMX
+4132,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,52,01/04/2023,2023,4,1,23,24,SANTA ISABEL TOLA,GUSTAVO A. MADERO,CDMX
+3297,negacion del servicio publico,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,02/06/2023,2023,6,2,21,13,BUENAVISTA,CUAUHTEMOC,CDMX
+4202,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,33,03/12/2023,2023,12,3,23,33,PLENITUD,AZCAPOTZALCO,CDMX
+8695,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,81,02/03/2023,2023,3,2,21,13,PEDREGAL DE SANTO DOMINGO,COYOACAN,CDMX
+3736,ddh sin datos,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,75,01/05/2023,2023,5,1,23,24,IGNACIO ALLENDE,AZCAPOTZALCO,CDMX
+8458,homicidio culposo por tránsito vehicular (colision),delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,01/11/2023,2023,11,1,23,24,INSURGENTES CUICUILCO,COYOACAN,CDMX
+4882,cobranza ilegitima,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,04/01/2023,2023,1,4,19,52,ADOLFO LÓPEZ MATEOS,VENUSTIANO CARRANZA,CDMX
+2531,lesiones culposas por transito vehicular,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,03/02/2023,2023,2,3,23,33,ESPERANZA,CUAUHTEMOC,CDMX
+2257,robo a transeunte en negocio con violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,04/05/2023,2023,5,4,19,52,CLAVERÍA,AZCAPOTZALCO,CDMX
+9524,fraude,delito de bajo impacto,FUERO COMUN,CADAVER,Femenino,19,03/12/2023,2023,12,3,23,33,SANTA MARTHA ACATITLA SUR,IZTAPALAPA,CDMX
+2251,robo de objetos,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,49,03/01/2023,2023,1,3,23,33,PORTALES ORIENTE,BENITO JUAREZ,CDMX
+4512,robo a transeunte en parques y mercados con violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/10/2023,2023,10,3,23,33,EJERCITO DE ORIENTE ZONA PEÑON,IZTAPALAPA,CDMX
+8225,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,26,01/10/2023,2023,10,1,23,24,HIPÓDROMO,CUAUHTEMOC,CDMX
+1360,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,40,02/12/2023,2023,12,2,21,13,LAS ARMAS,AZCAPOTZALCO,CDMX
+757,despojo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,46,01/09/2023,2023,9,1,23,24,PORTALES SUR,BENITO JUAREZ,CDMX
+1263,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,31,03/06/2023,2023,6,3,23,33,CARMEN SERDÁN,COYOACAN,CDMX
+8284,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,02/08/2023,2023,8,2,21,13,SAN SALVADOR CUAUHTENCO SECCION IV,MILPA ALTA,CDMX
+9925,usurpación de identidad,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,42,04/11/2023,2023,11,4,19,52,CIUDAD DE LOS DEPORTES,BENITO JUAREZ,CDMX
+2261,robo a pasajero en tren suburbano sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,04/08/2023,2023,8,4,19,52,SANTA CATARINA,AZCAPOTZALCO,CDMX
+3279,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,28,03/10/2023,2023,10,3,23,33,ANZURES,MIGUEL HIDALGO,CDMX
+2312,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,29,03/11/2023,2023,11,3,23,33,AMPLIACIÓN ALPES,ALVARO OBREGON,CDMX
+7669,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,CADAVER,Masculino,38,03/05/2023,2023,5,3,23,33,SANTA CRUZ ATOYAC,BENITO JUAREZ,CDMX
+7229,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,21,01/02/2023,2023,2,1,23,24,CENTRO,CUAUHTEMOC,CDMX
+6334,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,4,02/06/2023,2023,6,2,21,13,LINDAVISTA,GUSTAVO A. MADERO,CDMX
+2064,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,49,04/02/2023,2023,2,4,19,52,LINDAVISTA,GUSTAVO A. MADERO,CDMX
+5220,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,22,02/01/2023,2023,1,2,21,13,ROMA NORTE,CUAUHTEMOC,CDMX
+624,homicidio por arma blanca,homicidio doloso,FUERO COMUN,VICTIMA,Masculino,18,02/02/2023,2023,2,2,21,13,SANTA CRUZ ACALPIXCA - PUEBLO,XOCHIMILCO,CDMX
+2413,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,49,02/04/2023,2023,4,2,21,13,BALCONES DE CEHUAYO,ALVARO OBREGON,CDMX
+7996,contra la intimidad sexual,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,22,02/06/2023,2023,6,2,21,13,JOSÉ LÓPEZ PORTILLO,IZTAPALAPA,CDMX
+6150,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,34,02/08/2023,2023,8,2,21,13,CAMPESTRE COYOACÁN,COYOACAN,CDMX
+4341,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,02/01/2023,2023,1,2,21,13,PEDREGAL DE SANTO DOMINGO,COYOACAN,CDMX
+3147,robo a negocio sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,30,02/11/2023,2023,11,2,21,13,MIXCOAC,BENITO JUAREZ,CDMX
+4070,abuso de confianza,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,03/11/2023,2023,11,3,23,33,CONTADERO,CUAJIMALPA DE MORELOS,CDMX
+1266,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,49,03/01/2023,2023,1,3,23,33,INDUSTRIAL VALLEJO,AZCAPOTZALCO,CDMX
+5968,daño en propiedad ajena intencional,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,49,03/10/2023,2023,10,3,23,33,SAN JUAN XALPA,IZTAPALAPA,CDMX
+2649,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/08/2023,2023,8,3,23,33,DEL CARMEN,COYOACAN,CDMX
+5076,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,50,04/05/2024,2024,5,4,7,56,LORENZO BOTURINI,VENUSTIANO CARRANZA,CDMX
+2668,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,04/09/2024,2024,9,4,7,56,SAN SIMÓN TICUMAC,BENITO JUAREZ,CDMX
+5455,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,40,04/09/2024,2024,9,4,7,56,OJO DE AGUA,TLAHUAC,CDMX
+1014,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,01/02/2024,2024,2,1,19,0,HÉROES DE PADIERNA,TLALPAN,CDMX
+8740,daño en propiedad ajena intencional a bienes inmuebles,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,39,01/03/2024,2024,3,1,19,0,GABRIEL RAMOS MILLÁN SECCIÓN BRAMADERO,IZTACALCO,CDMX
+4138,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,49,05/01/2024,2024,1,5,1,2,BOSQUES DE LAS LOMAS,CUAJIMALPA DE MORELOS,CDMX
+4593,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,52,04/09/2024,2024,9,4,7,56,SAN MIGUEL TEOTONGO,IZTAPALAPA,CDMX
+9732,tentativa de extorsion,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,35,04/01/2024,2024,1,4,7,56,POLANCO,MIGUEL HIDALGO,CDMX
+6909,discriminacion,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,53,05/06/2024,2024,6,5,1,2,ARBOLEDAS DEL SUR,TLALPAN,CDMX
+2113,usurpación de identidad,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,46,03/05/2024,2024,5,3,21,41,EJERCITO DE AGUA PRIETA,IZTAPALAPA,CDMX
+81,robo de placa de automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,03/05/2024,2024,5,3,21,41,SANTA ÚRSULA XITLA,TLALPAN,CDMX
+7799,contra el cumplimiento de la obligacion alimentaria,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,10,04/12/2024,2024,12,4,7,56,TEPETONGO,TLALPAN,CDMX
+3674,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/02/2024,2024,2,3,21,41,PEDREGAL DE SAN NICOLÁS 1A SECCIÓN,TLALPAN,CDMX
+6908,homicidio culposo por tránsito vehicular (colision),delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,87,03/11/2024,2024,11,3,21,41,SAN JUAN DE ARAGÓN II SECCIÓN,GUSTAVO A. MADERO,CDMX
+5377,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,66,05/11/2024,2024,11,5,1,2,RESIDENCIAL ZACATENCO,GUSTAVO A. MADERO,CDMX
+3028,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,19,04/05/2024,2024,5,4,7,56,VALLE DEL SUR,IZTAPALAPA,CDMX
+8273,contra el cumplimiento de la obligacion alimentaria,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,16,04/01/2024,2024,1,4,7,56,GERTRUDIS SÁNCHEZ 2A SECCIÓN,GUSTAVO A. MADERO,CDMX
+2190,perdida de la vida por enfermedad,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,24,04/06/2024,2024,6,4,7,56,CORPUS CHRISTY,ALVARO OBREGON,CDMX
+8786,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,30,03/06/2024,2024,6,3,21,41,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+2565,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,02/03/2024,2024,3,2,19,9,LOMAS DE CHAPULTEPEC I SECCIÓN,MIGUEL HIDALGO,CDMX
+233,despojo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,03/05/2024,2024,5,3,21,41,BARRIO 18,XOCHIMILCO,CDMX
+5955,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,28,05/12/2024,2024,12,5,1,2,PEDREGAL DE SANTO DOMINGO,COYOACAN,CDMX
+7327,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,57,03/02/2024,2024,2,3,21,41,SAN JUAN DE ARAGÓN,GUSTAVO A. MADERO,CDMX
+6078,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,02/10/2024,2024,10,2,19,9,GENERAL IGNACIO ZARAGOZA,VENUSTIANO CARRANZA,CDMX
+9560,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,02/10/2024,2024,10,2,19,9,SAN SIMÓN TICUMAC,BENITO JUAREZ,CDMX
+7101,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,48,04/10/2024,2024,10,4,7,56,AMPLIACIÓN CASAS ALEMÁN,GUSTAVO A. MADERO,CDMX
+6867,"producción, impresión, enajenación, distribución, alteración o falsificación de títulos al portador, documentos de crédito públicos o vales de canje",delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,82,05/03/2024,2024,3,5,1,2,ÁLAMOS,BENITO JUAREZ,CDMX
+4368,lesiones culposas por transito vehicular en colision,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,05/09/2024,2024,9,5,1,2,NUEVA ATZACOALCO,GUSTAVO A. MADERO,CDMX
+8281,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,58,05/05/2024,2024,5,5,1,2,SANTIAGO ATZACOALCO,GUSTAVO A. MADERO,CDMX
+5080,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,04/04/2024,2024,4,4,7,56,BARRIO XALTOCAN,XOCHIMILCO,CDMX
+4450,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,53,02/12/2024,2024,12,2,19,9,LOMAS DE CHAPULTEPEC I SECCIÓN,MIGUEL HIDALGO,CDMX
+9166,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,49,02/09/2024,2024,9,2,19,9,PRO-HOGAR,AZCAPOTZALCO,CDMX
+4475,robo de placa de automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,41,04/12/2024,2024,12,4,7,56,NUEVA ATZACOALCO,GUSTAVO A. MADERO,CDMX
+8742,usurpación de identidad,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,04/10/2024,2024,10,4,7,56,JAMAICA,VENUSTIANO CARRANZA,CDMX
+6892,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,72,03/04/2024,2024,4,3,21,41,SAN FELIPE DE JESÚS,GUSTAVO A. MADERO,CDMX
+9620,despojo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/09/2024,2024,9,3,21,41,PUEBLA,VENUSTIANO CARRANZA,CDMX
+5593,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,27,03/06/2024,2024,6,3,21,41,VILLA LÁZARO CÁRDENAS,TLALPAN,CDMX
+733,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,71,04/10/2024,2024,10,4,7,56,SAN LUCAS,IZTAPALAPA,CDMX
+4538,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,42,04/03/2024,2024,3,4,7,56,BARRIO SAN SEBASTIÁN,TLAHUAC,CDMX
+2839,daño en propiedad ajena intencional a casa habitacion,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,55,02/08/2024,2024,8,2,19,9,PASEOS DE CHURUBUSCO,IZTAPALAPA,CDMX
+9501,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,04/04/2024,2024,4,4,7,56,NARVARTE,BENITO JUAREZ,CDMX
+3,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,54,03/10/2024,2024,10,3,21,41,AMPLIACIÓN CASAS ALEMÁN,GUSTAVO A. MADERO,CDMX
+2894,perdida de la vida por paro cardiaco,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,44,03/07/2024,2024,7,3,21,41,LOMAS DE SAN JUAN IXHUATEPEC 2A SECCIÓN,GUSTAVO A. MADERO,CDMX
+160,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,01/05/2024,2024,5,1,19,0,PERALVILLO,CUAUHTEMOC,CDMX
+4428,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,05/07/2024,2024,7,5,1,2,SALVADOR DÍAZ MIRÓN,GUSTAVO A. MADERO,CDMX
+1645,daño en propiedad ajena intencional a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,26,02/11/2024,2024,11,2,19,9,EL ROSARIO,COYOACAN,CDMX
+4591,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,02/02/2024,2024,2,2,19,9,JUÁREZ,CUAUHTEMOC,CDMX
+4845,daño en propiedad ajena intencional a bienes inmuebles,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,49,04/07/2024,2024,7,4,7,56,PREDIO EL MOLINO,IZTAPALAPA,CDMX
+466,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,04/05/2024,2024,5,4,7,56,EL MOLINO TEZONCO,IZTAPALAPA,CDMX
+8354,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,43,03/10/2024,2024,10,3,21,41,PERALVILLO,CUAUHTEMOC,CDMX
+2770,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,25,01/10/2024,2024,10,1,19,0,CENTRO,CUAUHTEMOC,CDMX
+9032,usurpación de identidad,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,57,02/01/2024,2024,1,2,19,9,HIDALGO,ALVARO OBREGON,CDMX
+8864,robo de vehiculo de servicio particular sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,54,02/02/2024,2024,2,2,19,9,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+7280,violacion equiparada,violación,FUERO COMUN,VICTIMA,Masculino,3,04/10/2024,2024,10,4,7,56,LOS REYES CULHUACÁN,IZTAPALAPA,CDMX
+3714,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,41,04/11/2024,2024,11,4,7,56,PASEOS DE TAXQUEÑA,COYOACAN,CDMX
+9654,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,63,02/12/2024,2024,12,2,19,9,TLALPAN CENTRO II,TLALPAN,CDMX
+4216,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,35,03/10/2024,2024,10,3,21,41,ADOLFO LÓPEZ MATEOS,VENUSTIANO CARRANZA,CDMX
+6923,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,04/02/2024,2024,2,4,7,56,DOCTORES,CUAUHTEMOC,CDMX
+941,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,23,03/03/2024,2024,3,3,21,41,PUEBLO NUEVO BAJO,LA MAGDALENA CONTRERAS,CDMX
+879,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,05/04/2024,2024,4,5,1,2,PEDREGAL DE SANTA URSULA,COYOACAN,CDMX
+8807,robo a negocio sin violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,25,03/12/2024,2024,12,3,21,41,CONDESA,CUAUHTEMOC,CDMX
+7085,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA,Femenino,24,04/03/2024,2024,3,4,7,56,SAN JUAN DE ARAGÓN,GUSTAVO A. MADERO,CDMX
+4187,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,25,04/10/2024,2024,10,4,7,56,SAN AGUSTÍN (DEL PUEBLO DE SAN ANDRÉS MIXQUIC),TLAHUAC,CDMX
+8337,robo a transeunte saliendo del cajero con violencia,robo a cuentahabiente saliendo del cajero con violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,04/05/2024,2024,5,4,7,56,AMPLIACION ZONA URBANA EJIDAL SANTA MARIA AZTAHUAC,IZTAPALAPA,CDMX
+8094,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,41,02/08/2024,2024,8,2,19,9,AMPLIACIÓN ASTURIAS,CUAUHTEMOC,CDMX
+5069,robo a transeunte en via publica sin violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,26,03/10/2024,2024,10,3,21,41,NUEVA ATZACOALCO,GUSTAVO A. MADERO,CDMX
+9470,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,46,04/03/2024,2024,3,4,7,56,NARVARTE,BENITO JUAREZ,CDMX
+1701,usurpación de identidad,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,39,05/05/2024,2024,5,5,1,2,AGRÍCOLA METROPOLITANA,TLAHUAC,CDMX
+6434,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,45,04/10/2024,2024,10,4,7,56,ARAGÓN LA VILLA,GUSTAVO A. MADERO,CDMX
+7602,acoso sexual,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,25,04/02/2024,2024,2,4,7,56,SANTA MARIA LA RIBERA,CUAUHTEMOC,CDMX
+2579,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/06/2024,2024,6,3,21,41,PROGRESO,ALVARO OBREGON,CDMX
+9424,daño en propiedad ajena culposa,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,70,02/12/2024,2024,12,2,19,9,LA MAGDALENA,LA MAGDALENA CONTRERAS,CDMX
+5871,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,61,04/03/2024,2024,3,4,7,56,DESARROLLO URBANO QUETZALCOATL,IZTAPALAPA,CDMX
+198,tentativa de extorsion,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,30,04/05/2024,2024,5,4,7,56,LA LAGUNA TICOMÁN,GUSTAVO A. MADERO,CDMX
+4570,tentativa de extorsion,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,04/07/2024,2024,7,4,7,56,MERCED BALBUENA,VENUSTIANO CARRANZA,CDMX
+6421,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,05/11/2024,2024,11,5,1,2,JARDINES DEL PEDREGAL,ALVARO OBREGON,CDMX
+9955,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,71,01/07/2024,2024,7,1,19,0,CORPUS CHRISTY,ALVARO OBREGON,CDMX
+5454,robo de vehiculo de pedales,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,32,03/10/2024,2024,10,3,21,41,CENTRO,CUAUHTEMOC,CDMX
+9111,robo de motocicleta sin violencia,robo de vehículo con y sin violencia,FUERO COMUN,LESIONADO,Masculino,23,04/11/2024,2024,11,4,7,56,GUERRERO,CUAUHTEMOC,CDMX
+9701,cobranza ilegitima,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,31,04/08/2024,2024,8,4,7,56,SAN MIGUEL ZAPOTITLA,TLAHUAC,CDMX
+6167,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/09/2024,2024,9,3,21,41,CENTRO,CUAUHTEMOC,CDMX
+552,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,44,01/01/2024,2024,1,1,19,0,JUAN ESCUTIA,IZTAPALAPA,CDMX
+1511,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,75,05/02/2024,2024,2,5,1,2,PORTALES SUR,BENITO JUAREZ,CDMX
+8394,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,28,01/02/2024,2024,2,1,19,0,EL RETOÑO,IZTAPALAPA,CDMX
+4896,amenazas,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,02/01/2024,2024,1,2,19,9,ZONA CENTRO,VENUSTIANO CARRANZA,CDMX
+6035,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,30,04/10/2024,2024,10,4,7,56,ESCANDÓN I SECCIÓN,MIGUEL HIDALGO,CDMX
+8086,robo de vehiculo de pedales,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,03/10/2024,2024,10,3,21,41,EL ROSARIO,AZCAPOTZALCO,CDMX
+7831,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,51,04/08/2024,2024,8,4,7,56,CAMPESTRE CHURUBUSCO,COYOACAN,CDMX
+9495,robo a pasajero / conductor de vehiculo con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,50,05/12/2024,2024,12,5,1,2,EJIDOS SAN JUAN DE ARAGON 1A SECCION,GUSTAVO A. MADERO,CDMX
+7530,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,23,04/02/2024,2024,2,4,7,56,SAN RAFAEL,CUAUHTEMOC,CDMX
+8675,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,04/04/2024,2024,4,4,7,56,SAN ANTONIO,IZTAPALAPA,CDMX
+1611,robo a pasajero a bordo de transporte público con violencia,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,45,03/07/2024,2024,7,3,21,41,TACUBA,MIGUEL HIDALGO,CDMX
+1277,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,02/04/2024,2024,4,2,19,9,AJUSCO,COYOACAN,CDMX
+3449,perdida de la vida por suicidio,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Femenino,30,02/10/2024,2024,10,2,19,9,CABEZA DE JUAREZ X,IZTAPALAPA,CDMX
+3444,daño en propiedad ajena culposa,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,46,05/02/2024,2024,2,5,1,2,DEL VALLE CENTRO,BENITO JUAREZ,CDMX
+7592,daño en propiedad ajena culposa por tránsito vehicular a automovil,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,05/05/2024,2024,5,5,1,2,AGRÍCOLA ORIENTAL,IZTACALCO,CDMX
+1073,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,34,05/09/2024,2024,9,5,1,2,PILOTO ADOLFO LÓPEZ MATEOS,ALVARO OBREGON,CDMX
+9839,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,33,03/04/2024,2024,4,3,21,41,PEDREGAL DE SAN NICOLÁS 3A SECCIÓN,TLALPAN,CDMX
+5654,perdida de la vida por otras causas,hecho no delictivo,HECHO NO DELICTIVO,VICTIMA Y DENUNCIANTE,Masculino,80,04/05/2024,2024,5,4,7,56,SAN ANDRÉS TETEPILCO,IZTAPALAPA,CDMX
+8179,robo de accesorios de auto,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,38,01/07/2024,2024,7,1,19,0,AMPLIACIÓN ASTURIAS,CUAUHTEMOC,CDMX
+154,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,78,02/12/2024,2024,12,2,19,9,PEDREGAL DE SANTO DOMINGO,COYOACAN,CDMX
+5890,lesiones intencionales por golpes,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,37,04/10/2024,2024,10,4,7,56,SAN GREGORIO ATLAPULCO,XOCHIMILCO,CDMX
+3773,amenazas,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,01/10/2024,2024,10,1,19,0,SAN DIEGO CHURUBUSCO,COYOACAN,CDMX
+5015,violencia familiar,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,35,04/02/2024,2024,2,4,7,56,SAN PEDRO,IZTAPALAPA,CDMX
+1200,violencia familiar,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,45,05/10/2024,2024,10,5,1,2,APATLACO,IZTAPALAPA,CDMX
+39,robo a transeunte en via publica con violencia,robo a transeunte en vía pública con y sin violencia,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,23,02/11/2024,2024,11,2,19,9,AMPLIACIÓN GABRIEL HERNÁNDEZ,GUSTAVO A. MADERO,CDMX
+5433,fraude,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,60,04/08/2024,2024,8,4,7,56,INPI PICOS,IZTACALCO,CDMX
+3236,robo de objetos,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Femenino,33,03/07/2024,2024,7,3,21,41,DEL PARQUE,VENUSTIANO CARRANZA,CDMX
+8461,robo de objetos del interior de un vehiculo,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,04/08/2024,2024,8,4,7,56,NAPOLES,BENITO JUAREZ,CDMX
+6008,robo de objetos,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,70,01/08/2024,2024,8,1,19,0,CIUDAD JARDÍN,COYOACAN,CDMX
+9611,usurpación de identidad,delito de bajo impacto,FUERO COMUN,LESIONADO,Masculino,56,04/02/2024,2024,2,4,7,56,SAN PEDRO DE LOS PINOS,BENITO JUAREZ,CDMX
+5834,robo a transeunte en parques y mercados con violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Femenino,32,02/06/2024,2024,6,2,19,9,LEYES DE REFORMA 1A SECCIÓN,IZTAPALAPA,CDMX
+2054,robo a casa habitacion sin violencia,delito de bajo impacto,FUERO COMUN,VICTIMA Y DENUNCIANTE,Masculino,50,04/05/2024,2024,5,4,7,56,SAN JUAN TLIHUACA,AZCAPOTZALCO,CDMX
+2058,lesiones culposas por transito vehicular,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,03/04/2024,2024,4,3,21,41,LAS TINAJAS,CUAJIMALPA DE MORELOS,CDMX
+2731,contra la intimidad sexual,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,40,05/07/2024,2024,7,5,1,2,PERALVILLO,CUAUHTEMOC,CDMX
+6849,fraude,delito de bajo impacto,FUERO COMUN,DENUNCIANTE Y VICTIMA,Masculino,37,01/08/2024,2024,8,1,19,0,SAN SIMÓN TICUMAC,BENITO JUAREZ,CDMX

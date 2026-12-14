@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predicción de Zona de Riesgo</title>
+</head>
+<body>
+    <h1>Formulario de Predicción de Zona de Riesgo</h1>
+    <form id="predictForm">
+        <label for="colonia_hecho">Colonia:</label>
+        <select id="colonia_hecho" name="colonia_hecho">
+            <!-- Opciones se llenarán dinámicamente -->
+        </select><br><br>
+
+        <label for="alcaldia_hecho">Alcaldía:</label>
+        <select id="alcaldia_hecho" name="alcaldia_hecho">
+            <!-- Opciones se llenarán dinámicamente -->
+        </select><br><br>
+
+        <label for="sexo">Sexo:</label>
+        <select id="sexo" name="sexo">
+            <!-- Opciones se llenarán dinámicamente -->
+        </select><br><br>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" required><br><br>
+
+        <label for="fecha_completa">Fecha:</label>
+        <input type="date" id="fecha_completa" name="fecha_completa" required><br><br>
+
+        <label for="hora">Hora:</label>
+        <input type="number" id="hora" name="hora" min="0" max="23" required><br><br>
+
+        <label for="minuto">Minuto:</label>
+        <input type="number" id="minuto" name="minuto" min="0" max="59" required><br><br>
+
+        <button type="submit">Predecir Zona de Riesgo</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script>
+        // Cargar las opciones de colonias, alcaldías y sexos
+        fetch('/opciones')
+            .then(response => response.json())
+            .then(data => {
+                const coloniaSelect = document.getElementById('colonia_hecho');
+                const alcaldiaSelect = document.getElementById('alcaldia_hecho');
+                const sexoSelect = document.getElementById('sexo');
+                
+                // Llenar las opciones de colonia
+                data.colonias.forEach(colonia => {
+                    const option = document.createElement('option');
+                    option.value = colonia;
+                    option.textContent = colonia;
+                    coloniaSelect.appendChild(option);
+                });
+
+                // Llenar las opciones de alcaldía
+                data.alcaldias.forEach(alcaldia => {
+                    const option = document.createElement('option');
+                    option.value = alcaldia;
+                    option.textContent = alcaldia;
+                    alcaldiaSelect.appendChild(option);
+                });
+
+                // Llenar las opciones de sexo
+                data.sexos.forEach(sexo => {
+                    const option = document.createElement('option');
+                    option.value = sexo;
+                    option.textContent = sexo;
+                    sexoSelect.appendChild(option);
+                });
+            });
+
+        // Manejar el envío del formulario
+        document.getElementById('predictForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            const data = {
+                colonia_hecho: formData.get('colonia_hecho'),
+                alcaldia_hecho: formData.get('alcaldia_hecho'),
+                sexo: formData.get('sexo'),
+                edad: parseInt(formData.get('edad')),
+                fecha_completa: formData.get('fecha_completa'),
+                hora: parseInt(formData.get('hora')),
+                minuto: parseInt(formData.get('minuto'))
+            };
+
+            // Enviar los datos al servidor para predecir la zona de riesgo
+            fetch('/predict', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(data),
+            })
+            .then(response => response.json())
+            .then(result => {
+                const resultadoDiv = document.getElementById('resultado');
+                resultadoDiv.innerHTML = <p>Probabilidad de zona de riesgo: ${result.probabilidad}%</p>;
+                if (result.delitos_frecuentes) {
+                    resultadoDiv.innerHTML += <p>Delitos más frecuentes en la zona: ${result.delitos_frecuentes.join(', ')}</p>;
+                }
+            })
+            .catch(error => console.error('Error al enviar solicitud:', error));
+        });
+    </script>
+</body>
+</html>
